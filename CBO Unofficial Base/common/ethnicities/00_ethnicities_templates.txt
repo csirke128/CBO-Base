@@ -1228,15 +1228,19 @@ ethnicity_template = {
     30 = {  name = male_pattern_baldness             range = { 0.45 0.6 }     } 
     30 = {  name = male_pattern_baldness             range = { 0.6 0.75 }     } 
     10 = {  name = male_pattern_baldness             range = { 0.75 1.0 }     } 
-}
+    }
 
-eyelashes_accessory = {
-    10 = { name = normal_eyelashes          range = { 0.0 1.0 } }
-}   
+	eyelashes_accessory = {
+		10 = { name = normal_eyelashes		  range = { 0.0 1.0 } }
+	}
 
-eye_accessory = {
-    10 = { name = normal_eyes      range = { 0.0 1.0 } }
-}
+	eye_accessory = {
+		10 = { name = normal_eyes	  range = { 0.0 1.0 } }
+	}
+
+	teeth_accessory = {
+		10 = { name = normal_teeth	  range = { 0.0 1.0 } }
+	}
 
 }
 
