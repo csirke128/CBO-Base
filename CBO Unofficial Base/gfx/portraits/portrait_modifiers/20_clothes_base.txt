@@ -56,8 +56,14 @@ clothes = { # Special group for the ruler designer only. The game expects this t
             modifier = {
                 add = 100
                 portrait_ruler_designer_trigger = yes
-				is_adult = yes
-				age >= 18
+                trigger_if = {
+                    limit = { exists = this }
+                    is_adult = yes
+                    age >= 18
+                }
+                trigger_else = {
+                    always = no
+                }
             }
         }
     }

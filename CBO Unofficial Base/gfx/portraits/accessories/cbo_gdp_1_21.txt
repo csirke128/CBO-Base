@@ -1,0 +1,254 @@
+﻿# CK3 1.21: register the GDP clothing assets absent from the 1.20 CBO override.
+# Uses the existing game meshes. No new model or texture assets are included.
+
+f_clothes_sec_gdp_chinese_nob_01 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_chinese_nob_01_entity
+	}
+}
+
+f_clothes_sec_gdp_western_com_01 = {
+	set_tags = "shrink_chest,shrink_belly,shrink_legs,shrink_upper_arms"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_western_com_01_entity
+	}
+}
+
+f_clothes_sec_gdp_western_era1_com_01 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_western_era1_com_01_entity
+	}
+}
+
+f_clothes_sec_gdp_western_era1_com_02 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_western_era1_com_02_entity
+	}
+}
+
+f_clothes_sec_gdp_western_era4_lo_nob_02 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_western_era4_lo_nob_02_entity
+	}
+}
+
+f_clothes_sec_gdp_western_era4_nob_01_hi_a = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_western_era4_nob_01_hi_a_entity
+	}
+}
+
+f_clothes_sec_gdp_western_era4_nob_01_hi_b = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_western_era4_nob_01_hi_b_entity
+	}
+}
+
+f_clothes_sec_gdp_western_era4_nob_01_lo = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_western_era4_nob_01_lo_entity
+	}
+}
+
+f_clothes_sec_gdp_western_era4_roy_01 = {
+	set_tags = "shrink_arms,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = f_clothes_sec_gdp_western_era4_roy_01_entity
+	}
+}
+
+m_clothes_sec_gdp_chinese_nob_01 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_chinese_nob_01_entity
+	}
+}
+
+m_clothes_sec_gdp_chinese_nob_01_hi = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_chinese_nob_01_hi_entity
+	}
+}
+
+m_clothes_sec_gdp_chinese_roy_01 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_chinese_roy_01_entity
+	}
+}
+
+m_clothes_sec_gdp_mena_nob_01_hi = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_mena_nob_01_hi_entity
+	}
+}
+
+m_clothes_sec_gdp_mena_nob_01_lo = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_mena_nob_01_lo_entity
+	}
+}
+
+m_clothes_sec_gdp_mena_nob_02 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_mena_nob_02_entity
+	}
+}
+
+m_clothes_sec_gdp_western_com_01 = {
+	set_tags = "shrink_chest,shrink_belly,short_skirt,shrink_upper_arms"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_com_01_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era1_com_01 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era1_com_01_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era1_com_02 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era1_com_02_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era1_nob_01 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era1_nob_01_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era1_republic_01 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era1_republic_01_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era4_nob_01_hi = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era4_nob_01_hi_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era4_nob_01_lo = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era4_nob_01_lo_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era4_nob_02_hi = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era4_nob_02_hi_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era4_nob_02_lo = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era4_nob_02_lo_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era4_nob_03_lo = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era4_nob_03_lo_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era4_republic_01 = {
+	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era4_republic_01_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era4_roy_01 = {
+	set_tags = ""
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era4_roy_01_entity
+	}
+}
+
+m_clothes_sec_gdp_western_era4_roy_02 = {
+	set_tags = ""
+	entity = {
+		required_tags = ""
+		shared_pose_entity = torso
+		entity = m_clothes_sec_gdp_western_era4_roy_02_entity
+	}
+}
