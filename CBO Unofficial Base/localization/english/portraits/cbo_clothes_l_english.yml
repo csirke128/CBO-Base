@@ -1,15 +1,7 @@
 ﻿l_english:
 
- PORTRAIT_MODIFIER_custom_headgear_female_headgear_religious_catholic_high_01:0 "Bishop's Mitre"
- PORTRAIT_MODIFIER_custom_headgear_female_headgear_religious_dde_catholic_high_01:0 "Archbishop's Mitre"
- PORTRAIT_MODIFIER_custom_headgear_female_headgear_religious_catholic_head_01:0 "Papal Tiara"
- PORTRAIT_MODIFIER_custom_headgear_female_headgear_religious_orthodox_high_01:0 "Patriarch's Headgear"
- PORTRAIT_MODIFIER_custom_headgear_female_headgear_religious_orthodox_head_01:0 "Ecumenical Patriarch's Headgear"
  
- PORTRAIT_MODIFIER_custom_clothes_female_clothes_religious_catholic_head_01:0 "Papal Robe"
- PORTRAIT_MODIFIER_custom_clothes_female_clothes_religious_catholic_high_01:0 "Bishop Robe 1"
  PORTRAIT_MODIFIER_custom_clothes_female_clothes_religious_dde_catholic_high_01_common:0 "Bishop Robe 2"
- PORTRAIT_MODIFIER_custom_clothes_female_clothes_religious_orthodox_high_01:0 "Orthodox Robe 1"
  PORTRAIT_MODIFIER_custom_clothes_female_clothes_religious_orthodox_head_01_common:0 "Orthodox Robe 2"
  PORTRAIT_MODIFIER_custom_clothes_female_clothes_religious_catholic_devoted_01:0 "Nun's Robe 1"
  PORTRAIT_MODIFIER_custom_clothes_female_clothes_religious_catholic_devoted_02_common:0 "Nun's Robe 2"
@@ -25,8 +17,6 @@
 
  PORTRAIT_MODIFIER_clothing_type_customization:0 "Revealing Clothes"
  
- PORTRAIT_MODIFIER_custom_clothes_male_clothes_secular_western_nudity_01:1 "$PORTRAIT_MODIFIER_custom_clothes_no_clothes$"
- PORTRAIT_MODIFIER_custom_clothes_female_clothes_secular_western_nudity_01:1 "$PORTRAIT_MODIFIER_custom_clothes_no_clothes$"
  
  PORTRAIT_MODIFIER_cbo_clothes_customization_nun_revealing_2_clothes:0 "Nuns Robe Revealing"
  PORTRAIT_MODIFIER_cbo_clothes_customization_monk_revealing_2_clothes:0 "Monk Robe Revealing"
