@@ -12,7 +12,7 @@ f_clothes_sec_gdp_chinese_nob_01 = {
 }
 
 f_clothes_sec_gdp_western_com_01 = {
-	set_tags = "shrink_chest,shrink_belly,shrink_legs,shrink_upper_arms"
+	set_tags = "shrink_chest,shrink_belly,shrink_legs,shrink_arms"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
