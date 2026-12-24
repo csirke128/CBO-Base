@@ -87,6 +87,7 @@ f_clothes_sec_gdp_western_era4_roy_01 = {
 
 m_clothes_sec_gdp_chinese_nob_01 = {
 	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -96,6 +97,7 @@ m_clothes_sec_gdp_chinese_nob_01 = {
 
 m_clothes_sec_gdp_chinese_nob_01_hi = {
 	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
