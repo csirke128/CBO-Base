@@ -311,7 +311,6 @@ muscularity = {
 					value = 0
 
 					if = {
-						limit = { NOT = { exists = var:bb_gene_bs_body_shape } }
 						if = {
 							limit = { exists = scope:ruler_designer }
 							add = scope:prowess
@@ -350,7 +349,6 @@ muscularity = {
 					value = 0
 
 					if = {
-						limit = { NOT = { exists = var:bb_gene_bs_body_shape } }
 						if = { 
 							limit = { exists = scope:ruler_designer }
 							add = scope:prowess
