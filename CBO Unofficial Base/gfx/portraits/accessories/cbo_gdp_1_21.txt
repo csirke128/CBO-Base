@@ -2,7 +2,8 @@
 # Uses the existing game meshes. No new model or texture assets are included.
 
 f_clothes_sec_gdp_chinese_nob_01 = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed,shoulders_clothed,shrink_armpit_default"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
