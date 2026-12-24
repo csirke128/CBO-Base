@@ -149,7 +149,7 @@ m_clothes_sec_gdp_western_com_01 = {
 }
 
 m_clothes_sec_gdp_western_era1_com_01 = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -221,7 +221,7 @@ m_clothes_sec_gdp_western_era4_nob_02_lo = {
 }
 
 m_clothes_sec_gdp_western_era4_nob_03_lo = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
