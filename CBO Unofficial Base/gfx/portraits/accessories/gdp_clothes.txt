@@ -2,7 +2,8 @@
 # Uses the existing game meshes. No new model or texture assets are included.
 
 f_clothes_sec_gdp_chinese_nob_01 = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed,shoulders_clothed,shrink_armpit_default"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -11,7 +12,7 @@ f_clothes_sec_gdp_chinese_nob_01 = {
 }
 
 f_clothes_sec_gdp_western_com_01 = {
-	set_tags = "shrink_chest,shrink_belly,shrink_legs,shrink_upper_arms"
+	set_tags = "shrink_chest,shrink_belly,shrink_legs,shrink_arms"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -20,7 +21,7 @@ f_clothes_sec_gdp_western_com_01 = {
 }
 
 f_clothes_sec_gdp_western_era1_com_01 = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -47,7 +48,8 @@ f_clothes_sec_gdp_western_era4_lo_nob_02 = {
 }
 
 f_clothes_sec_gdp_western_era4_nob_01_hi_a = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed,shoulders_clothed,waist_clothed,breasts_clothed"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -56,7 +58,8 @@ f_clothes_sec_gdp_western_era4_nob_01_hi_a = {
 }
 
 f_clothes_sec_gdp_western_era4_nob_01_hi_b = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed,shoulders_clothed,waist_clothed,breasts_clothed"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -65,7 +68,8 @@ f_clothes_sec_gdp_western_era4_nob_01_hi_b = {
 }
 
 f_clothes_sec_gdp_western_era4_nob_01_lo = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed,shoulders_clothed,waist_clothed,breasts_clothed"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -74,7 +78,7 @@ f_clothes_sec_gdp_western_era4_nob_01_lo = {
 }
 
 f_clothes_sec_gdp_western_era4_roy_01 = {
-	set_tags = "shrink_arms,shrink_belly"
+	set_tags = "shrink_arms,shrink_belly,shrink_chest"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -84,6 +88,7 @@ f_clothes_sec_gdp_western_era4_roy_01 = {
 
 m_clothes_sec_gdp_chinese_nob_01 = {
 	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -93,6 +98,7 @@ m_clothes_sec_gdp_chinese_nob_01 = {
 
 m_clothes_sec_gdp_chinese_nob_01_hi = {
 	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -102,6 +108,7 @@ m_clothes_sec_gdp_chinese_nob_01_hi = {
 
 m_clothes_sec_gdp_chinese_roy_01 = {
 	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_butt,butt_clothed,hips_clothed"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -146,7 +153,7 @@ m_clothes_sec_gdp_western_com_01 = {
 }
 
 m_clothes_sec_gdp_western_era1_com_01 = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -164,7 +171,7 @@ m_clothes_sec_gdp_western_era1_com_02 = {
 }
 
 m_clothes_sec_gdp_western_era1_nob_01 = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -173,7 +180,7 @@ m_clothes_sec_gdp_western_era1_nob_01 = {
 }
 
 m_clothes_sec_gdp_western_era1_republic_01 = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -182,7 +189,7 @@ m_clothes_sec_gdp_western_era1_republic_01 = {
 }
 
 m_clothes_sec_gdp_western_era4_nob_01_hi = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -191,7 +198,7 @@ m_clothes_sec_gdp_western_era4_nob_01_hi = {
 }
 
 m_clothes_sec_gdp_western_era4_nob_01_lo = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -218,7 +225,7 @@ m_clothes_sec_gdp_western_era4_nob_02_lo = {
 }
 
 m_clothes_sec_gdp_western_era4_nob_03_lo = {
-	set_tags = "shrink_arms,shrink_chest,shrink_belly"
+	set_tags = "shrink_arms,shrink_chest,shrink_belly,shrink_legs"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -236,7 +243,7 @@ m_clothes_sec_gdp_western_era4_republic_01 = {
 }
 
 m_clothes_sec_gdp_western_era4_roy_01 = {
-	set_tags = ""
+	set_tags = "shrink_arms,shrink_chest"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
@@ -245,7 +252,7 @@ m_clothes_sec_gdp_western_era4_roy_01 = {
 }
 
 m_clothes_sec_gdp_western_era4_roy_02 = {
-	set_tags = ""
+	set_tags = "shrink_arms,shrink_chest"
 	entity = {
 		required_tags = ""
 		shared_pose_entity = torso
