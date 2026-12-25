@@ -2,7 +2,7 @@
 # History database id:haripunjaya_ruler_7
 bookmark_mandalas_867_padumaraja={
 	type=male
-	id=12573
+	id=17307
 	random_seed=3616751218
 	age=0.370000
 	genes={ 		hair_color={ 10 254 59 252 }
@@ -97,22 +97,22 @@ bookmark_mandalas_867_padumaraja={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_smooth_1" 179 "complexion_smooth_1" 154 }
  		gene_height={ "normal_height" 137 "normal_height" 137 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 214 "body_fat_head_fat_medium" 143 }
-	 		gene_bs_penis_size={ "penis_size" 135 "penis_size" 135 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 101 "penis_thickness" 101 }
-	 		gene_bs_ball_size={ "ball_size" 136 "ball_size" 136 }
-	 		gene_bs_butt_size={ "butt_size" 104 "butt_size" 104 }
-	 		gene_bs_nipples={ "nipples" 123 "nipples" 123 }
-	 		gene_bs_hips={ "hips" 88 "hips" 88 }
-	 		gene_bs_shoulders={ "shoulders" 108 "shoulders" 108 }
-	 		gene_bs_waist={ "waist" 134 "waist" 134 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 214 "body_mid" 214 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 203 "body_fat_head_fat_medium" 143 }
+	 		gene_bs_penis_size={ "penis_size" 51 "penis_size" 51 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 102 "penis_thickness" 102 }
+	 		gene_bs_ball_size={ "ball_size" 149 "ball_size" 149 }
+	 		gene_bs_butt_size={ "butt_size" 15 "butt_size" 15 }
+	 		gene_bs_nipples={ "nipples" 91 "nipples" 91 }
+	 		gene_bs_hips={ "hips" 37 "hips" 37 }
+	 		gene_bs_shoulders={ "shoulders" 111 "shoulders" 111 }
+	 		gene_bs_waist={ "waist" 108 "waist" 108 }
+	 		gene_areolas={ "areolas_3" 0 "areolas_3" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 203 "body_mid" 203 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average" 40 "body_shape_average" 5 }
+ 		gene_bs_body_shape={ "body_shape_average" 55 "body_shape_average" 5 }
  		gene_bs_bust={ "bust_clothes" 128 "bust_clothes" 202 }
  		gene_age={ "old_2" 214 "old_2" 214 }
  		gene_eyebrows_shape={ "avg_spacing_low_thickness" 255 "avg_spacing_low_thickness" 129 }
@@ -120,18 +120,21 @@ bookmark_mandalas_867_padumaraja={
  		gene_body_hair={ "body_hair_sparse_lower_stubble" 165 "body_hair_sparse_lower_stubble" 165 }
  		gene_hair_type={ "hair_straight_thin_beard" 162 "hair_straight_thin_beard" 162 }
  		gene_baldness={ "male_pattern_baldness" 156 "male_pattern_baldness" 156 }
- 		eye_accessory={ "normal_eyes_no_shadow" 255 "normal_eyes" 82 }
+ 		eye_accessory={ "normal_eyes" 82 "normal_eyes" 82 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 208 "normal_eyelashes" 208 }
  		beards={ "ep2_beards" 255 "no_beard" 0 }
  		hairstyles={ "indian_hairstyles_wavy" 169 "all_hairstyles" 0 }
  		legwear={ "no_legwear" 1 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 1 "no_clothes_hood" 0 }
  		clothes={ "tgp_southeast_high_nobility_clothes" 117 "most_clothes" 0 }
- 		headgear={ "tgp_southeast_nobility" 127 "no_headgear" 0 }
+ 		headgear={ "tgp_southeast_nobility" 251 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
 	entity={ 2616704408 2616704408 }
@@ -140,7 +143,7 @@ bookmark_mandalas_867_padumaraja={
 			invert=no
 		}
  {
-			hash=1485265044
+			hash=2495432340
 			invert=no
 		}
  }

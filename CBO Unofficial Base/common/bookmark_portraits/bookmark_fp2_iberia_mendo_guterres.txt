@@ -2,7 +2,8 @@
 # History database id:73857
 bookmark_fp2_iberia_mendo_guterres={
 	type=male
-	id=4270244003
+	id=20004
+	random_seed=4270244003
 	age=0.200000
 	genes={ 		hair_color={ 195 252 205 201 }
  		skin_color={ 67 80 55 66 }
@@ -96,22 +97,22 @@ bookmark_fp2_iberia_mendo_guterres={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_3" 175 "complexion_3" 175 }
  		gene_height={ "normal_height" 131 "normal_height" 131 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 161 "body_fat_head_fat_low" 146 }
-	 		gene_bs_penis_size={ "penis_size" 46 "penis_size" 46 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 59 "penis_thickness" 59 }
-	 		gene_bs_ball_size={ "ball_size" 104 "ball_size" 104 }
-	 		gene_bs_butt_size={ "butt_size" 74 "butt_size" 74 }
-	 		gene_bs_nipples={ "nipples" 101 "nipples" 101 }
-	 		gene_bs_hips={ "hips" 91 "hips" 91 }
-	 		gene_bs_shoulders={ "shoulders" 122 "shoulders" 122 }
-	 		gene_bs_waist={ "waist" 122 "waist" 122 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 162 "body_fat_head_fat_low" 146 }
+	 		gene_bs_penis_size={ "penis_size" 123 "penis_size" 123 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 107 "penis_thickness" 107 }
+	 		gene_bs_ball_size={ "ball_size" 35 "ball_size" 35 }
+	 		gene_bs_butt_size={ "butt_size" 111 "butt_size" 111 }
+	 		gene_bs_nipples={ "nipples" 116 "nipples" 116 }
+	 		gene_bs_hips={ "hips" 62 "hips" 62 }
+	 		gene_bs_shoulders={ "shoulders" 1 "shoulders" 1 }
+	 		gene_bs_waist={ "waist" 158 "waist" 158 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 161 "body_mid" 161 }
+			gene_bs_body_fat_distribution={ "body_mid" 162 "body_mid" 162 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_rectangle_half" 35 "body_shape_rectangle_full" 0 }
+ 		gene_bs_body_shape={ "body_shape_rectangle_half" 71 "body_shape_rectangle_full" 0 }
  		gene_bs_bust={ "bust_clothes" 44 "bust_clothes" 55 }
  		gene_age={ "old_4" 75 "old_4" 75 }
  		gene_eyebrows_shape={ "far_spacing_lower_thickness" 178 "far_spacing_lower_thickness" 178 }
@@ -123,16 +124,20 @@ bookmark_fp2_iberia_mendo_guterres={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 98 "normal_eyelashes" 98 }
  		beards={ "fp2_beards_straight" 41 "no_beard" 0 }
- 		cloaks={ "ep2_cloak_western_era1_low_nobility" 144 "no_cloak" 0 }
  		hairstyles={ "scripted_character_hairstyles_03" 211 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 213 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "ep2_western_era1_war_nobility_clothes" 93 "most_clothes" 0 }
- 		headgear={ "ep2_western_era1_war_nobility" 29 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 32 "no_clothes_hood" 0 }
+ 		cloaks={ "ep2_cloak_western_era1_low_nobility" 144 "no_cloak" 0 }
+ 		clothes={ "ep2_western_era1_high_nobility_clothes" 126 "most_clothes" 0 }
+ 		headgear={ "fp2_scripted_headgear_01" 25 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
+ 		gene_cloak={ "cloak_additive" 255 "cloak_additive" 0 }
  }
 	entity={ 979141817 979141817 }
 	tags={ {
@@ -148,15 +153,11 @@ bookmark_fp2_iberia_mendo_guterres={
 			invert=no
 		}
  {
-			hash=1921638387
+			hash=75156179
 			invert=no
 		}
  {
 			hash=2670398845
-			invert=no
-		}
- {
-			hash=3548283999
 			invert=no
 		}
  {

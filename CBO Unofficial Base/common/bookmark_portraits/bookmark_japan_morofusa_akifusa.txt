@@ -2,7 +2,7 @@
 # History database id:japanese_minamoto_murakami_13
 bookmark_japan_morofusa_akifusa={
 	type=male
-	id=33446
+	id=41176
 	random_seed=3164645481
 	age=0.290000
 	genes={ 		hair_color={ 94 250 114 251 }
@@ -93,27 +93,27 @@ bookmark_japan_morofusa_akifusa={
  		face_detail_temple_def={ "temple_def" 0 "temple_def" 64 }
  		expression_brow_wrinkles={ "brow_wrinkles_02" 37 "brow_wrinkles_04" 30 }
  		expression_eye_wrinkles={ "eye_wrinkles_01" 96 "eye_wrinkles_02" 198 }
- 		expression_forehead_wrinkles={ "forehead_wrinkles_03" 183 "forehead_wrinkles_01" 45 }
+ 		expression_forehead_wrinkles={ "forehead_wrinkles_03" 255 "forehead_wrinkles_01" 45 }
  		expression_other={ "cheek_wrinkles_both_01" 86 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_smooth_1" 205 "complexion_1" 233 }
  		gene_height={ "normal_height" 114 "normal_height" 104 }
  		gene_bs_body_type={ "body_fat_head_fat_full" 119 "body_fat_head_fat_full" 147 }
-	 		gene_bs_penis_size={ "penis_size" 82 "penis_size" 82 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 13 "penis_thickness" 13 }
-	 		gene_bs_ball_size={ "ball_size" 121 "ball_size" 121 }
-	 		gene_bs_butt_size={ "butt_size" 75 "butt_size" 75 }
-	 		gene_bs_nipples={ "nipples" 74 "nipples" 74 }
-	 		gene_bs_hips={ "hips" 134 "hips" 134 }
-	 		gene_bs_shoulders={ "shoulders" 123 "shoulders" 123 }
-	 		gene_bs_waist={ "waist" 119 "waist" 119 }
+	 		gene_bs_penis_size={ "penis_size" 57 "penis_size" 57 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 104 "penis_thickness" 104 }
+	 		gene_bs_ball_size={ "ball_size" 75 "ball_size" 75 }
+	 		gene_bs_butt_size={ "butt_size" 32 "butt_size" 32 }
+	 		gene_bs_nipples={ "nipples" 78 "nipples" 78 }
+	 		gene_bs_hips={ "hips" 164 "hips" 164 }
+	 		gene_bs_shoulders={ "shoulders" 120 "shoulders" 120 }
+	 		gene_bs_waist={ "waist" 142 "waist" 142 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
 			gene_bs_body_fat_distribution={ "body_mid" 119 "body_mid" 119 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average" 140 "body_shape_average" 32 }
- 		gene_bs_bust={ "bust_clothes" 148 "bust_clothes" 111 }
+ 		gene_bs_body_shape={ "body_shape_average" 165 "body_shape_average" 32 }
+ 		gene_bs_bust={ "bust_clothes" 118 "bust_clothes" 111 }
  		gene_age={ "old_4" 91 "old_1" 207 }
  		gene_eyebrows_shape={ "far_spacing_low_thickness" 157 "far_spacing_low_thickness" 180 }
  		gene_eyebrows_fullness={ "layer_2_low_thickness" 206 "layer_2_high_thickness" 239 }
@@ -123,19 +123,22 @@ bookmark_japan_morofusa_akifusa={
  		eye_accessory={ "normal_eyes" 98 "normal_eyes" 98 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 255 "normal_eyelashes" 255 }
- 		beards={ "thin_beards_straight" 67 "no_beard" 0 }
- 		hairstyles={ "tgp_japanese_high_nobility_hairstyles" 224 "all_hairstyles" 0 }
+ 		beards={ "tgp_japanese_beards" 140 "no_beard" 0 }
+ 		hairstyles={ "tgp_japanese_hairstyles" 255 "all_hairstyles" 0 }
  		legwear={ "tgp_japanese_imperial_legwear" 46 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "tgp_japanese_high_nobility_clothes" 117 "most_clothes" 0 }
- 		headgear={ "tgp_japanese_high_nobility" 170 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 239 "no_clothes_hood" 0 }
+ 		clothes={ "tgp_japanese_high_nobility_clothes" 58 "most_clothes" 0 }
+ 		headgear={ "tgp_japanese_high_nobility" 65 "no_headgear" 0 }
  		gene_makeup={ "no_makeup" 141 "no_makeup" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 3861905792 3861905792 }
+	entity={ 2616704408 2616704408 }
 	tags={ {
 			hash=2125534279
 			invert=no
@@ -146,10 +149,6 @@ bookmark_japan_morofusa_akifusa={
 		}
  {
 			hash=442032108
-			invert=no
-		}
- {
-			hash=2793867254
 			invert=no
 		}
  {

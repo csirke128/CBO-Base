@@ -2,7 +2,7 @@
 # History database id:japanese_yamato_376
 bookmark_japan_go_reizei_tameyuki={
 	type=boy
-	id=37955
+	id=45980
 	random_seed=1298572512
 	age=0.070000
 	genes={ 		hair_color={ 94 250 54 249 }
@@ -97,23 +97,23 @@ bookmark_japan_go_reizei_tameyuki={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_3" 220 "complexion_smooth_1" 149 }
  		gene_height={ "normal_height" 121 "normal_height" 104 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 134 "body_fat_head_fat_medium" 140 }
-	 		gene_bs_penis_size={ "penis_size" 253 "penis_size" 253 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 139 "penis_thickness" 139 }
-	 		gene_bs_ball_size={ "ball_size" 129 "ball_size" 129 }
-	 		gene_bs_butt_size={ "butt_size" 124 "butt_size" 124 }
-	 		gene_bs_nipples={ "nipples" 17 "nipples" 17 }
-	 		gene_bs_hips={ "hips" 60 "hips" 60 }
-	 		gene_bs_shoulders={ "shoulders" 83 "shoulders" 83 }
-	 		gene_bs_waist={ "waist" 102 "waist" 102 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 130 "body_fat_head_fat_medium" 140 }
+	 		gene_bs_penis_size={ "penis_size" 167 "penis_size" 167 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 97 "penis_thickness" 97 }
+	 		gene_bs_ball_size={ "ball_size" 44 "ball_size" 44 }
+	 		gene_bs_butt_size={ "butt_size" 80 "butt_size" 80 }
+	 		gene_bs_nipples={ "nipples" 96 "nipples" 96 }
+	 		gene_bs_hips={ "hips" 55 "hips" 55 }
+	 		gene_bs_shoulders={ "shoulders" 140 "shoulders" 140 }
+	 		gene_bs_waist={ "waist" 109 "waist" 109 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 134 "body_mid" 134 }
+			gene_bs_body_fat_distribution={ "body_mid" 130 "body_mid" 130 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_rectangle_half" 35 "body_shape_average" 36 }
- 		gene_bs_bust={ "bust_clothes" 140 "bust_shape_3_half" 187 }
+ 		gene_bs_body_shape={ "body_shape_rectangle_half" 45 "body_shape_average" 36 }
+ 		gene_bs_bust={ "bust_clothes" 112 "bust_shape_3_half" 187 }
  		gene_age={ "old_3" 209 "old_1" 97 }
  		gene_eyebrows_shape={ "avg_spacing_avg_thickness" 255 "far_spacing_lower_thickness" 174 }
  		gene_eyebrows_fullness={ "layer_2_avg_thickness" 255 "layer_2_low_thickness" 193 }
@@ -127,9 +127,12 @@ bookmark_japan_go_reizei_tameyuki={
  		hairstyles={ "tgp_japanese_hairstyles" 255 "all_hairstyles" 0 }
  		legwear={ "tgp_japanese_imperial_legwear" 79 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 25 "no_clothes_hood" 0 }
  		clothes={ "tgp_japanese_high_nobility_clothes" 104 "most_clothes" 0 }
  		headgear={ "no_headgear" 0 "no_headgear" 0 }
  		gene_makeup={ "no_makeup" 207 "no_makeup" 0 }
@@ -137,19 +140,23 @@ bookmark_japan_go_reizei_tameyuki={
  }
 	entity={ 616600735 3478549277 }
 	tags={ {
-			hash=876021575
-			invert=no
-		}
- {
 			hash=2125534279
 			invert=no
 		}
  {
-			hash=2670398845
+			hash=681013727
 			invert=no
 		}
  {
-			hash=681013727
+			hash=4248726513
+			invert=no
+		}
+ {
+			hash=876021575
+			invert=no
+		}
+ {
+			hash=2670398845
 			invert=no
 		}
  {

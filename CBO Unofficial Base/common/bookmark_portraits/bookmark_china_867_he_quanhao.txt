@@ -2,7 +2,7 @@
 # History database id:he_4F55_30_1
 bookmark_china_867_he_quanhao={
 	type=male
-	id=13631
+	id=18736
 	random_seed=3244347174
 	age=0.275472
 	genes={ 		hair_color={ 83 250 83 250 }
@@ -97,22 +97,22 @@ bookmark_china_867_he_quanhao={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_smooth_1" 232 "complexion_smooth_1" 232 }
  		gene_height={ "normal_height" 180 "normal_height" 180 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 135 "body_fat_head_fat_low" 153 }
-	 		gene_bs_penis_size={ "penis_size" 69 "penis_size" 69 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 237 "penis_thickness" 237 }
-	 		gene_bs_ball_size={ "ball_size" 76 "ball_size" 76 }
-	 		gene_bs_butt_size={ "butt_size" 159 "butt_size" 159 }
-	 		gene_bs_nipples={ "nipples" 102 "nipples" 102 }
-	 		gene_bs_hips={ "hips" 138 "hips" 138 }
-	 		gene_bs_shoulders={ "shoulders" 123 "shoulders" 123 }
-	 		gene_bs_waist={ "waist" 72 "waist" 72 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 135 "body_mid" 135 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 108 "body_fat_head_fat_low" 153 }
+	 		gene_bs_penis_size={ "penis_size" 130 "penis_size" 130 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 82 "penis_thickness" 82 }
+	 		gene_bs_ball_size={ "ball_size" 156 "ball_size" 156 }
+	 		gene_bs_butt_size={ "butt_size" 77 "butt_size" 77 }
+	 		gene_bs_nipples={ "nipples" 183 "nipples" 183 }
+	 		gene_bs_hips={ "hips" 48 "hips" 48 }
+	 		gene_bs_shoulders={ "shoulders" 32 "shoulders" 32 }
+	 		gene_bs_waist={ "waist" 159 "waist" 159 }
+	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 108 "body_mid" 108 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_triangle_full" 115 "body_shape_triangle_full" 14 }
+ 		gene_bs_body_shape={ "body_shape_triangle_full" 146 "body_shape_triangle_full" 14 }
  		gene_bs_bust={ "bust_clothes" 67 "bust_shape_2_half" 106 }
  		gene_age={ "old_3" 54 "old_3" 54 }
  		gene_eyebrows_shape={ "avg_spacing_avg_thickness" 255 "avg_spacing_avg_thickness" 201 }
@@ -125,13 +125,16 @@ bookmark_china_867_he_quanhao={
  		eyelashes_accessory={ "normal_eyelashes" 200 "normal_eyelashes" 200 }
  		beards={ "tgp_chinese_beards" 26 "no_beard" 0 }
  		hairstyles={ "tgp_chinese_hairstyles" 62 "all_hairstyles" 0 }
- 		legwear={ "tgp_chinese_war_legwear" 126 "all_legwear" 0 }
+ 		legwear={ "tgp_chinese_war_legwear" 240 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "tgp_chinese_war_nobility_clothes" 126 "most_clothes" 0 }
- 		headgear={ "tgp_chinese_era1_war_nobility" 126 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 12 "no_clothes_hood" 0 }
+ 		clothes={ "tgp_chinese_war_nobility_clothes" 255 "most_clothes" 0 }
+ 		headgear={ "tgp_chinese_era2_war_nobility" 29 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
 	entity={ 2823875796 2823875796 }
@@ -160,11 +163,15 @@ bookmark_china_867_he_quanhao={
 			invert=no
 		}
  {
-			hash=1500963499
+			hash=3548283999
 			invert=no
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=2842715111
 			invert=no
 		}
  {

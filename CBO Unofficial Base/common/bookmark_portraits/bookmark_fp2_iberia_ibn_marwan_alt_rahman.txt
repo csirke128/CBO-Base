@@ -2,7 +2,8 @@
 # History database id:andalusian0095
 bookmark_fp2_iberia_ibn_marwan_alt_rahman={
 	type=boy
-	id=67111346
+	id=20880
+	random_seed=67111346
 	age=0.130000
 	genes={ 		hair_color={ 88 250 29 238 }
  		skin_color={ 170 141 169 130 }
@@ -90,28 +91,28 @@ bookmark_fp2_iberia_ibn_marwan_alt_rahman={
  		face_detail_nose_ridge_def={ "nose_ridge_def_pos" 35 "nose_ridge_def_neg" 1 }
  		face_detail_nose_tip_def={ "nose_tip_def" 7 "nose_tip_def" 173 }
  		face_detail_temple_def={ "temple_def" 214 "temple_def" 79 }
- 		expression_brow_wrinkles={ "brow_wrinkles_01" 11 "brow_wrinkles_02" 16 }
+ 		expression_brow_wrinkles={ "brow_wrinkles_01" 0 "brow_wrinkles_02" 16 }
  		expression_eye_wrinkles={ "eye_wrinkles_01" 255 "eye_wrinkles_01" 38 }
  		expression_forehead_wrinkles={ "forehead_wrinkles_03" 236 "forehead_wrinkles_02" 190 }
- 		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
+ 		expression_other={ "cheek_wrinkles_both_01" 51 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_5" 79 "complexion_2" 184 }
  		gene_height={ "normal_height" 122 "normal_height" 127 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 77 "body_fat_head_fat_medium" 117 }
-	 		gene_bs_penis_size={ "penis_size" 118 "penis_size" 118 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 75 "penis_thickness" 75 }
-	 		gene_bs_ball_size={ "ball_size" 70 "ball_size" 70 }
-	 		gene_bs_butt_size={ "butt_size" 52 "butt_size" 52 }
-	 		gene_bs_nipples={ "nipples" 78 "nipples" 78 }
-	 		gene_bs_hips={ "hips" 126 "hips" 126 }
-	 		gene_bs_shoulders={ "shoulders" 132 "shoulders" 132 }
-	 		gene_bs_waist={ "waist" 156 "waist" 156 }
-	 		gene_areolas={ "areolas_3" 0 "areolas_3" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 77 "body_mid" 77 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 134 "body_fat_head_fat_medium" 117 }
+	 		gene_bs_penis_size={ "penis_size" 167 "penis_size" 167 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 223 "penis_thickness" 223 }
+	 		gene_bs_ball_size={ "ball_size" 45 "ball_size" 45 }
+	 		gene_bs_butt_size={ "butt_size" 61 "butt_size" 61 }
+	 		gene_bs_nipples={ "nipples" 103 "nipples" 103 }
+	 		gene_bs_hips={ "hips" 117 "hips" 117 }
+	 		gene_bs_shoulders={ "shoulders" 134 "shoulders" 134 }
+	 		gene_bs_waist={ "waist" 154 "waist" 154 }
+	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 134 "body_mid" 134 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_triangle_half" 25 "body_shape_rectangle_full" 0 }
+ 		gene_bs_body_shape={ "body_shape_triangle_half" 40 "body_shape_rectangle_full" 0 }
  		gene_bs_bust={ "bust_clothes" 76 "bust_shape_2_full" 103 }
  		gene_age={ "old_3" 59 "old_2" 170 }
  		gene_eyebrows_shape={ "far_spacing_high_thickness" 227 "avg_spacing_avg_thickness" 242 }
@@ -123,18 +124,25 @@ bookmark_fp2_iberia_ibn_marwan_alt_rahman={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 22 "normal_eyelashes" 22 }
  		beards={ "fp2_beards_curly" 108 "no_beard" 0 }
- 		hairstyles={ "fp2_hairstyles_iberian_muslim_wavy" 156 "all_hairstyles" 0 }
+ 		hairstyles={ "sp4_mena_hairstyles" 174 "all_hairstyles" 0 }
  		legwear={ "mena_common_legwear" 85 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 240 "no_clothes_hood" 0 }
  		clothes={ "fp2_muslim_low_nobility_clothes" 203 "most_clothes" 0 }
- 		headgear={ "no_headgear" 0 "no_headgear" 0 }
+ 		headgear={ "gdp_mena_low_nobility" 58 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 616600735 3478549277 }
+	entity={ 807438772 807438772 }
 	tags={ {
+			hash=1921638387
+			invert=no
+		}
+ {
 			hash=2125534279
 			invert=no
 		}
@@ -148,6 +156,10 @@ bookmark_fp2_iberia_ibn_marwan_alt_rahman={
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=2495432340
 			invert=no
 		}
  }

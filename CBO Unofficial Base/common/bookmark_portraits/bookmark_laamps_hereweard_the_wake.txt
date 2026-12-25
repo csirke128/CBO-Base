@@ -2,7 +2,7 @@
 # History database id:90028
 bookmark_laamps_hereweard_the_wake={
 	type=male
-	id=35396
+	id=43088
 	random_seed=548221349
 	age=0.220000
 	genes={ 		hair_color={ 90 122 90 250 }
@@ -97,22 +97,22 @@ bookmark_laamps_hereweard_the_wake={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_5" 173 "complexion_5" 173 }
  		gene_height={ "normal_height" 145 "normal_height" 114 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 162 "body_fat_head_fat_low" 151 }
-	 		gene_bs_penis_size={ "penis_size" 173 "penis_size" 173 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 53 "penis_thickness" 53 }
-	 		gene_bs_ball_size={ "ball_size" 178 "ball_size" 178 }
-	 		gene_bs_butt_size={ "butt_size" 125 "butt_size" 125 }
-	 		gene_bs_nipples={ "nipples" 124 "nipples" 124 }
-	 		gene_bs_hips={ "hips" 56 "hips" 56 }
-	 		gene_bs_shoulders={ "shoulders" 89 "shoulders" 89 }
-	 		gene_bs_waist={ "waist" 118 "waist" 118 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 162 "body_mid" 162 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 175 "body_fat_head_fat_low" 151 }
+	 		gene_bs_penis_size={ "penis_size" 94 "penis_size" 94 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 198 "penis_thickness" 198 }
+	 		gene_bs_ball_size={ "ball_size" 2 "ball_size" 2 }
+	 		gene_bs_butt_size={ "butt_size" 19 "butt_size" 19 }
+	 		gene_bs_nipples={ "nipples" 167 "nipples" 167 }
+	 		gene_bs_hips={ "hips" 125 "hips" 125 }
+	 		gene_bs_shoulders={ "shoulders" 145 "shoulders" 145 }
+	 		gene_bs_waist={ "waist" 140 "waist" 140 }
+	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 175 "body_mid" 175 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_half" 112 "body_shape_pear_full" 0 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_half" 132 "body_shape_pear_full" 0 }
  		gene_bs_bust={ "bust_clothes" 90 "bust_shape_4_half" 113 }
  		gene_age={ "old_1" 49 "old_1" 49 }
  		gene_eyebrows_shape={ "far_spacing_avg_thickness" 179 "far_spacing_avg_thickness" 247 }
@@ -123,21 +123,23 @@ bookmark_laamps_hereweard_the_wake={
  		eye_accessory={ "normal_eyes" 141 "normal_eyes" 141 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 83 "normal_eyelashes" 83 }
- 		beards={ "all_beards" 139 "no_beard" 0 }
- 		cloaks={ "camp_purpose_brigands_cloaks" 184 "no_cloak" 0 }
- 		gene_bs_cloak={ "cloak" 255 "no_cloak" 0 }
+ 		beards={ "all_beards" 134 "no_beard" 0 }
  		hairstyles={ "all_hairstyles" 198 "all_hairstyles" 0 }
  		legwear={ "fp1_common_legwear" 159 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
  		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
  		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 65 "no_clothes_hood" 0 }
+ 		cloaks={ "camp_purpose_brigands_cloaks" 184 "no_cloak" 0 }
+ 		gene_bs_cloak={ "cloak" 255 "no_cloak" 0 }
  		clothes={ "northern_war_nobility_clothes" 126 "most_clothes" 0 }
+ 		headgear={ "northern_war" 126 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  		props_right={ "ep2_northern_mace" 167 "no_props" 0 }
- 		gene_additive_animations_fat={ "fat_additive" 22 "fat_additive" 0 }
+ 		gene_additive_animations_fat={ "fat_additive" 48 "fat_additive" 0 }
  		gene_additive_animations_dwarf={ "dwarf_additive" 0 "dwarf_additive" 0 }
  		gene_retargeting_fix={ "female_prop" 0 "female_prop" 0 }
  }
@@ -159,7 +161,15 @@ bookmark_laamps_hereweard_the_wake={
 			invert=no
 		}
  {
+			hash=1921638387
+			invert=no
+		}
+ {
 			hash=2670398845
+			invert=no
+		}
+ {
+			hash=3548283999
 			invert=no
 		}
  {

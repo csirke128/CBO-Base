@@ -2,7 +2,7 @@
 # History database id:khmer_varman_9
 bookmark_mandalas_867_jayavarman_angkor={
 	type=male
-	id=11517
+	id=15955
 	random_seed=1598005327
 	age=0.470000
 	genes={ 		hair_color={ 84 242 84 242 }
@@ -97,22 +97,22 @@ bookmark_mandalas_867_jayavarman_angkor={
  		expression_other={ "cheek_wrinkles_both_01" 50 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_smooth_1" 235 "complexion_smooth_1" 235 }
  		gene_height={ "normal_height" 115 "normal_height" 115 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 94 "body_fat_head_fat_medium" 115 }
-	 		gene_bs_penis_size={ "penis_size" 234 "penis_size" 234 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 16 "penis_thickness" 16 }
-	 		gene_bs_ball_size={ "ball_size" 98 "ball_size" 98 }
-	 		gene_bs_butt_size={ "butt_size" 77 "butt_size" 77 }
-	 		gene_bs_nipples={ "nipples" 219 "nipples" 219 }
-	 		gene_bs_hips={ "hips" 119 "hips" 119 }
-	 		gene_bs_shoulders={ "shoulders" 91 "shoulders" 91 }
-	 		gene_bs_waist={ "waist" 132 "waist" 132 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 145 "body_fat_head_fat_medium" 115 }
+	 		gene_bs_penis_size={ "penis_size" 48 "penis_size" 48 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 191 "penis_thickness" 191 }
+	 		gene_bs_ball_size={ "ball_size" 137 "ball_size" 137 }
+	 		gene_bs_butt_size={ "butt_size" 158 "butt_size" 158 }
+	 		gene_bs_nipples={ "nipples" 148 "nipples" 148 }
+	 		gene_bs_hips={ "hips" 103 "hips" 103 }
+	 		gene_bs_shoulders={ "shoulders" 140 "shoulders" 140 }
+	 		gene_bs_waist={ "waist" 19 "waist" 19 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 94 "body_mid" 94 }
+			gene_bs_body_fat_distribution={ "body_mid" 145 "body_mid" 145 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average" 107 "body_shape_average" 57 }
+ 		gene_bs_body_shape={ "body_shape_average" 122 "body_shape_average" 57 }
  		gene_bs_bust={ "bust_clothes" 19 "bust_shape_4_half" 31 }
  		gene_age={ "old_4" 180 "old_4" 180 }
  		gene_eyebrows_shape={ "avg_spacing_lower_thickness" 191 "avg_spacing_high_thickness" 153 }
@@ -127,20 +127,23 @@ bookmark_mandalas_867_jayavarman_angkor={
  		hairstyles={ "western_hairstyles_straight" 114 "all_hairstyles" 0 }
  		legwear={ "no_legwear" 38 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 38 "no_clothes_hood" 0 }
  		clothes={ "tgp_southeast_high_nobility_clothes" 76 "most_clothes" 0 }
- 		headgear={ "tgp_southeast_nobility" 255 "no_headgear" 0 }
+ 		headgear={ "tgp_southeast_royal" 126 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
 	entity={ 2268070609 2268070609 }
 	tags={ {
-			hash=1485265044
+			hash=1921638387
 			invert=no
 		}
  {
-			hash=3672171019
+			hash=1485265044
 			invert=no
 		}
  }

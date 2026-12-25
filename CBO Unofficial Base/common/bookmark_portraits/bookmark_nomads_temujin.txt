@@ -1,10 +1,10 @@
 # Auto generated file, do not edit manually. Created using console command dump_bookmark_portraits
 # History database id:125501
 bookmark_nomads_temujin={
-	type=male
-	id=31770
+	type=boy
+	id=65308
 	random_seed=2227034478
-	age=0.180000
+	age=0.160000
 	genes={ 		hair_color={ 124 252 124 252 }
  		skin_color={ 185 76 199 80 }
  		eye_color={ 117 217 35 242 }
@@ -97,22 +97,22 @@ bookmark_nomads_temujin={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_5" 147 "complexion_1" 164 }
  		gene_height={ "normal_height" 142 "normal_height" 114 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 150 "body_fat_head_fat_low" 116 }
-	 		gene_bs_penis_size={ "penis_size" 32 "penis_size" 32 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 48 "penis_thickness" 48 }
-	 		gene_bs_ball_size={ "ball_size" 117 "ball_size" 117 }
-	 		gene_bs_butt_size={ "butt_size" 129 "butt_size" 129 }
-	 		gene_bs_nipples={ "nipples" 106 "nipples" 106 }
-	 		gene_bs_hips={ "hips" 177 "hips" 177 }
-	 		gene_bs_shoulders={ "shoulders" 100 "shoulders" 100 }
-	 		gene_bs_waist={ "waist" 115 "waist" 115 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 178 "body_fat_head_fat_low" 116 }
+	 		gene_bs_penis_size={ "penis_size" 63 "penis_size" 63 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 62 "penis_thickness" 62 }
+	 		gene_bs_ball_size={ "ball_size" 40 "ball_size" 40 }
+	 		gene_bs_butt_size={ "butt_size" 110 "butt_size" 110 }
+	 		gene_bs_nipples={ "nipples" 132 "nipples" 132 }
+	 		gene_bs_hips={ "hips" 255 "hips" 255 }
+	 		gene_bs_shoulders={ "shoulders" 131 "shoulders" 131 }
+	 		gene_bs_waist={ "waist" 73 "waist" 73 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 150 "body_mid" 150 }
+			gene_bs_body_fat_distribution={ "body_mid" 178 "body_mid" 178 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average_clothed" 230 "body_shape_average_clothed" 17 }
+ 		gene_bs_body_shape={ "body_shape_average_clothed" 255 "body_shape_average_clothed" 17 }
  		gene_bs_bust={ "bust_clothes" 94 "bust_shape_4_half" 168 }
  		gene_age={ "old_1" 153 "old_1" 153 }
  		gene_eyebrows_shape={ "far_spacing_low_thickness" 212 "avg_spacing_high_thickness" 222 }
@@ -123,24 +123,21 @@ bookmark_nomads_temujin={
  		eye_accessory={ "normal_eyes" 96 "normal_eyes" 96 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 94 "normal_eyelashes" 94 }
- 		beards={ "all_beards" 249 "no_beard" 0 }
- 		hairstyles={ "all_hairstyles" 255 "all_hairstyles" 0 }
+ 		beards={ "all_beards" 210 "no_beard" 0 }
+ 		hairstyles={ "all_hairstyles" 218 "all_hairstyles" 0 }
  		legwear={ "mena_war_legwear" 39 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "mpo_mongol_imperial_clothes" 255 "most_clothes" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 2 "no_clothes_hood" 0 }
+ 		clothes={ "mpo_mongol_high_nobility_clothes" 255 "most_clothes" 0 }
  		headgear={ "mpo_mongol_commoner" 255 "no_headgear" 0 }
  		gene_balding_hair_effect={ "shaved_baldness" 255 "no_baldness" 0 }
  		gene_cloak={ "cloak_additive" 255 "cloak_additive" 0 }
  }
-	override={
-		portrait_modifier_overrides={
-			custom_clothes=m_clothes_sec_mpo_mongol_imp_01
-		}
-	}
-
 	entity={ 1863162561 1863162561 }
 	tags={ {
 			hash=2125534279
@@ -148,6 +145,10 @@ bookmark_nomads_temujin={
 		}
  {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=876021575
 			invert=no
 		}
  {

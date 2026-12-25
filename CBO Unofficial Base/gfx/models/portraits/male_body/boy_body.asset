@@ -49,6 +49,7 @@ pdxmesh = {
 
 	blend_shape = { id = "male_bs_body_neutral"										type = "blendshapes/male_bs_body_neutral.mesh" }
 	
+    blend_shape = { id = "male_bs_body_shrink_upper_arms"							type = "blendshapes/male_bs_body_shrink_upper_arms.mesh" }
 	blend_shape = { id = "male_bs_body_shrink_arms"									type = "blendshapes/male_bs_body_shrink_arms.mesh" }
 	blend_shape = { id = "male_bs_body_shrink_belly"								type = "blendshapes/male_bs_body_shrink_belly.mesh" }
 	blend_shape = { id = "male_bs_body_shrink_legs"									type = "blendshapes/male_bs_body_shrink_legs.mesh" }
@@ -236,6 +237,7 @@ entity = {
 	attribute = { name = "bs_body_shrink_chest"											blend_shape = "male_bs_body_shrink_chest" }
 	attribute = { name = "bs_body_shrink_legs"											blend_shape = "male_bs_body_shrink_legs" }
 	attribute = { name = "bs_body_shrink_feet"											blend_shape = "male_bs_body_shrink_feet" }
+	attribute = { name = "bs_body_shrink_upper_arms"									blend_shape = "male_bs_body_shrink_upper_arms" }
 	attribute = { name = "bs_body_shrink_arms"											blend_shape = "male_bs_body_shrink_arms" }
 	attribute = { name = "bs_body_shrink_belly"											blend_shape = "male_bs_body_shrink_belly" }
 	attribute = { name = "bs_body_shrink_hands"											blend_shape = "male_bs_body_shrink_hands" }
@@ -1366,7 +1368,11 @@ entity = {
 	state = {	name = "divine_ecstasy_kneeling"										animation = "body_divine_ecstasy_kneeling" looping = no next_state = "divine_ecstasy_kneeling" }
 	state = {	name = "whipping"														animation = "body_whipping" looping = no next_state = "whipping" }
 	state = {	name = "self_flagellation"												animation = "body_self_flagellation" looping = no next_state = "self_flagellation" }
-	# CK3 1.21: restore missing vanilla animation states
+
+	#################################################################################################################################################################
+	#																				GDP																				#
+	#################################################################################################################################################################
+
 	state = {	name = "singing"														animation = "body_singing" looping = no next_state = "singing" }
 	state = {	name = "singing"														animation = "body_singing" looping = no next_state = "singing_loop" }
 	state = {	name = "singing_loop"													animation = "body_singing_loop" looping = no next_state = "singing_loop" }

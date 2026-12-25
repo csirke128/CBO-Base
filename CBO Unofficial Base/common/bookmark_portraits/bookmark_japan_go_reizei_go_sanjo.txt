@@ -2,7 +2,7 @@
 # History database id:japanese_yamato_45
 bookmark_japan_go_reizei_go_sanjo={
 	type=male
-	id=32860
+	id=40453
 	random_seed=414142595
 	age=0.320000
 	genes={ 		hair_color={ 68 249 94 250 }
@@ -97,23 +97,23 @@ bookmark_japan_go_reizei_go_sanjo={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_smooth_1" 205 "complexion_3" 174 }
  		gene_height={ "normal_height" 136 "normal_height" 136 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 116 "body_fat_head_fat_medium" 133 }
-	 		gene_bs_penis_size={ "penis_size" 24 "penis_size" 24 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 76 "penis_thickness" 76 }
-	 		gene_bs_ball_size={ "ball_size" 2 "ball_size" 2 }
-	 		gene_bs_butt_size={ "butt_size" 193 "butt_size" 193 }
-	 		gene_bs_nipples={ "nipples" 115 "nipples" 115 }
-	 		gene_bs_hips={ "hips" 248 "hips" 248 }
-	 		gene_bs_shoulders={ "shoulders" 81 "shoulders" 81 }
-	 		gene_bs_waist={ "waist" 122 "waist" 122 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 110 "body_fat_head_fat_medium" 133 }
+	 		gene_bs_penis_size={ "penis_size" 93 "penis_size" 93 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 83 "penis_thickness" 83 }
+	 		gene_bs_ball_size={ "ball_size" 115 "ball_size" 115 }
+	 		gene_bs_butt_size={ "butt_size" 20 "butt_size" 20 }
+	 		gene_bs_nipples={ "nipples" 87 "nipples" 87 }
+	 		gene_bs_hips={ "hips" 94 "hips" 94 }
+	 		gene_bs_shoulders={ "shoulders" 159 "shoulders" 159 }
+	 		gene_bs_waist={ "waist" 76 "waist" 76 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 116 "body_mid" 116 }
+			gene_bs_body_fat_distribution={ "body_mid" 110 "body_mid" 110 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_apple_half" 51 "body_shape_average" 8 }
- 		gene_bs_bust={ "bust_clothes" 97 "bust_shape_1_half" 122 }
+ 		gene_bs_body_shape={ "body_shape_apple_half" 61 "body_shape_average" 8 }
+ 		gene_bs_bust={ "bust_clothes" 77 "bust_shape_1_half" 122 }
  		gene_age={ "old_1" 66 "old_3" 209 }
  		gene_eyebrows_shape={ "no_eyebrows" 174 "avg_spacing_lower_thickness" 148 }
  		gene_eyebrows_fullness={ "no_eyebrows" 254 "layer_2_low_thickness" 237 }
@@ -124,18 +124,21 @@ bookmark_japan_go_reizei_go_sanjo={
  		teeth_accessory={ "ohaguro_teeth" 255 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 43 "normal_eyelashes" 43 }
  		beards={ "no_beard" 13 "no_beard" 0 }
- 		hairstyles={ "tgp_japanese_high_nobility_hairstyles" 36 "all_hairstyles" 0 }
+ 		hairstyles={ "tgp_japanese_hairstyles" 126 "all_hairstyles" 0 }
  		legwear={ "tgp_japanese_imperial_legwear" 57 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "tgp_japanese_high_nobility_clothes" 27 "most_clothes" 0 }
- 		headgear={ "tgp_japanese_high_nobility" 136 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 71 "no_clothes_hood" 0 }
+ 		clothes={ "tgp_japanese_high_nobility_clothes" 71 "most_clothes" 0 }
+ 		headgear={ "tgp_japanese_royalty" 140 "no_headgear" 0 }
  		gene_makeup={ "japanese_01" 118 "no_makeup" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 2616704408 2616704408 }
+	entity={ 1332749072 1332749072 }
 	tags={ {
 			hash=2125534279
 			invert=no
@@ -145,11 +148,11 @@ bookmark_japan_go_reizei_go_sanjo={
 			invert=no
 		}
  {
-			hash=442032108
+			hash=876021575
 			invert=no
 		}
  {
-			hash=876021575
+			hash=1921638387
 			invert=no
 		}
  {
@@ -157,11 +160,11 @@ bookmark_japan_go_reizei_go_sanjo={
 			invert=no
 		}
  {
-			hash=1500963499
+			hash=1563190100
 			invert=no
 		}
  {
-			hash=1563190100
+			hash=1485265044
 			invert=no
 		}
  {

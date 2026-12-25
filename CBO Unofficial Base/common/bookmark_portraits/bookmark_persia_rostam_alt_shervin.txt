@@ -2,7 +2,8 @@
 # History database id:160295
 bookmark_persia_rostam_alt_shervin={
 	type=boy
-	id=643765179
+	id=22071
+	random_seed=643765179
 	age=0.010000
 	genes={ 		hair_color={ 73 235 48 243 }
  		skin_color={ 138 124 149 120 }
@@ -96,22 +97,22 @@ bookmark_persia_rostam_alt_shervin={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_5" 240 "complexion_2" 245 }
  		gene_height={ "normal_height" 127 "normal_height" 114 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 128 "body_fat_head_fat_low" 105 }
-	 		gene_bs_penis_size={ "penis_size" 72 "penis_size" 72 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 94 "penis_thickness" 94 }
-	 		gene_bs_ball_size={ "ball_size" 24 "ball_size" 24 }
-	 		gene_bs_butt_size={ "butt_size" 68 "butt_size" 68 }
-	 		gene_bs_nipples={ "nipples" 11 "nipples" 11 }
-	 		gene_bs_hips={ "hips" 138 "hips" 138 }
-	 		gene_bs_shoulders={ "shoulders" 121 "shoulders" 121 }
-	 		gene_bs_waist={ "waist" 101 "waist" 101 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 128 "body_mid" 128 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 129 "body_fat_head_fat_low" 105 }
+	 		gene_bs_penis_size={ "penis_size" 55 "penis_size" 55 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 86 "penis_thickness" 86 }
+	 		gene_bs_ball_size={ "ball_size" 68 "ball_size" 68 }
+	 		gene_bs_butt_size={ "butt_size" 129 "butt_size" 129 }
+	 		gene_bs_nipples={ "nipples" 97 "nipples" 97 }
+	 		gene_bs_hips={ "hips" 61 "hips" 61 }
+	 		gene_bs_shoulders={ "shoulders" 122 "shoulders" 122 }
+	 		gene_bs_waist={ "waist" 168 "waist" 168 }
+	 		gene_areolas={ "areolas_2" 0 "areolas_2" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 129 "body_mid" 129 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_half" 45 "body_shape_average" 0 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_half" 40 "body_shape_average" 0 }
  		gene_bs_bust={ "bust_clothes" 44 "bust_shape_2_full" 111 }
  		gene_age={ "old_4" 113 "old_2" 26 }
  		gene_eyebrows_shape={ "avg_spacing_avg_thickness" 245 "close_spacing_low_thickness" 182 }
@@ -126,9 +127,12 @@ bookmark_persia_rostam_alt_shervin={
  		hairstyles={ "western_baby_hairstyles" 197 "all_hairstyles" 0 }
  		legwear={ "no_legwear" 183 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 183 "no_clothes_hood" 0 }
  		clothes={ "western_children_commoner_clothes" 96 "most_clothes" 0 }
  		headgear={ "no_headgear" 0 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
@@ -140,6 +144,10 @@ bookmark_persia_rostam_alt_shervin={
 		}
  {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=4248726513
 			invert=no
 		}
  }

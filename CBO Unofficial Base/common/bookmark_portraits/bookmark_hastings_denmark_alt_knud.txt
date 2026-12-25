@@ -2,7 +2,8 @@
 # History database id:101519
 bookmark_hastings_denmark_alt_knud={
 	type=male
-	id=3656578613
+	id=42932
+	random_seed=3656578613
 	age=0.230000
 	genes={ 		hair_color={ 165 115 97 92 }
  		skin_color={ 66 96 78 96 }
@@ -92,26 +93,26 @@ bookmark_hastings_denmark_alt_knud={
  		face_detail_temple_def={ "temple_def" 124 "temple_def" 200 }
  		expression_brow_wrinkles={ "brow_wrinkles_03" 72 "brow_wrinkles_04" 250 }
  		expression_eye_wrinkles={ "eye_wrinkles_01" 192 "eye_wrinkles_03" 210 }
- 		expression_forehead_wrinkles={ "forehead_wrinkles_03" 141 "forehead_wrinkles_01" 33 }
+ 		expression_forehead_wrinkles={ "forehead_wrinkles_03" 255 "forehead_wrinkles_01" 33 }
  		expression_other={ "cheek_wrinkles_left_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_5" 159 "complexion_7" 78 }
  		gene_height={ "normal_height" 159 "normal_height" 132 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 118 "body_fat_head_fat_medium" 149 }
-	 		gene_bs_penis_size={ "penis_size" 69 "penis_size" 69 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 107 "penis_thickness" 107 }
-	 		gene_bs_ball_size={ "ball_size" 106 "ball_size" 106 }
-	 		gene_bs_butt_size={ "butt_size" 92 "butt_size" 92 }
-	 		gene_bs_nipples={ "nipples" 194 "nipples" 194 }
-	 		gene_bs_hips={ "hips" 92 "hips" 92 }
-	 		gene_bs_shoulders={ "shoulders" 8 "shoulders" 8 }
-	 		gene_bs_waist={ "waist" 129 "waist" 129 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 89 "body_fat_head_fat_medium" 149 }
+	 		gene_bs_penis_size={ "penis_size" 57 "penis_size" 57 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 51 "penis_thickness" 51 }
+	 		gene_bs_ball_size={ "ball_size" 53 "ball_size" 53 }
+	 		gene_bs_butt_size={ "butt_size" 115 "butt_size" 115 }
+	 		gene_bs_nipples={ "nipples" 159 "nipples" 159 }
+	 		gene_bs_hips={ "hips" 180 "hips" 180 }
+	 		gene_bs_shoulders={ "shoulders" 153 "shoulders" 153 }
+	 		gene_bs_waist={ "waist" 135 "waist" 135 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 118 "body_mid" 118 }
+			gene_bs_body_fat_distribution={ "body_mid" 89 "body_mid" 89 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_half" 29 "body_shape_triangle_half" 12 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_half" 54 "body_shape_triangle_half" 12 }
  		gene_bs_bust={ "bust_clothes" 78 "bust_shape_3_full" 133 }
  		gene_age={ "old_1" 82 "old_4" 87 }
  		gene_eyebrows_shape={ "avg_spacing_avg_thickness" 170 "avg_spacing_avg_thickness" 153 }
@@ -123,20 +124,27 @@ bookmark_hastings_denmark_alt_knud={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 216 "normal_eyelashes" 216 }
  		beards={ "no_beard" 127 "no_beard" 0 }
- 		cloaks={ "no_cloak" 248 "no_cloak" 0 }
- 		hairstyles={ "all_hairstyles" 35 "all_hairstyles" 0 }
+ 		hairstyles={ "all_hairstyles" 26 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 21 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "northern_high_nobility_clothes" 99 "most_clothes" 0 }
- 		headgear={ "northern_high_nobility" 96 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 253 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 248 "no_cloak" 0 }
+ 		clothes={ "northern_war_nobility_clothes" 255 "most_clothes" 0 }
+ 		headgear={ "northern_war" 255 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 3942081117 3942081117 }
+	entity={ 2616704408 2616704408 }
 	tags={ {
 			hash=2125534279
+			invert=no
+		}
+ {
+			hash=4280794887
 			invert=no
 		}
  {
@@ -144,7 +152,11 @@ bookmark_hastings_denmark_alt_knud={
 			invert=no
 		}
  {
-			hash=3672171019
+			hash=75156179
+			invert=no
+		}
+ {
+			hash=1921638387
 			invert=no
 		}
  {
@@ -152,11 +164,15 @@ bookmark_hastings_denmark_alt_knud={
 			invert=no
 		}
  {
-			hash=1500963499
+			hash=3548283999
 			invert=no
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=2842715111
 			invert=no
 		}
  {

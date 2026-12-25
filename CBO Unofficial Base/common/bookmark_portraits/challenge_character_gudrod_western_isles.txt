@@ -2,7 +2,8 @@
 # History database id:5788
 challenge_character_gudrod_western_isles={
 	type=boy
-	id=472648299
+	id=44317
+	random_seed=472648299
 	age=0.170000
 	genes={ 		hair_color={ 120 248 75 75 }
  		skin_color={ 35 83 45 81 }
@@ -96,22 +97,22 @@ challenge_character_gudrod_western_isles={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_1" 143 "complexion_5" 206 }
  		gene_height={ "normal_height" 124 "normal_height" 132 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 99 "body_fat_head_fat_medium" 114 }
-	 		gene_bs_penis_size={ "penis_size" 126 "penis_size" 126 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 16 "penis_thickness" 16 }
-	 		gene_bs_ball_size={ "ball_size" 44 "ball_size" 44 }
-	 		gene_bs_butt_size={ "butt_size" 44 "butt_size" 44 }
-	 		gene_bs_nipples={ "nipples" 74 "nipples" 74 }
-	 		gene_bs_hips={ "hips" 92 "hips" 92 }
-	 		gene_bs_shoulders={ "shoulders" 181 "shoulders" 181 }
-	 		gene_bs_waist={ "waist" 172 "waist" 172 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 99 "body_mid" 99 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 123 "body_fat_head_fat_medium" 114 }
+	 		gene_bs_penis_size={ "penis_size" 201 "penis_size" 201 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 45 "penis_thickness" 45 }
+	 		gene_bs_ball_size={ "ball_size" 111 "ball_size" 111 }
+	 		gene_bs_butt_size={ "butt_size" 40 "butt_size" 40 }
+	 		gene_bs_nipples={ "nipples" 120 "nipples" 120 }
+	 		gene_bs_hips={ "hips" 69 "hips" 69 }
+	 		gene_bs_shoulders={ "shoulders" 104 "shoulders" 104 }
+	 		gene_bs_waist={ "waist" 169 "waist" 169 }
+	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 123 "body_mid" 123 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_full" 163 "body_shape_apple_half" 49 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_full" 199 "body_shape_apple_half" 49 }
  		gene_bs_bust={ "bust_clothes" 132 "bust_shape_2_half" 169 }
  		gene_age={ "old_1" 90 "old_4" 9 }
  		gene_eyebrows_shape={ "far_spacing_avg_thickness" 238 "avg_spacing_low_thickness" 145 }
@@ -123,17 +124,19 @@ challenge_character_gudrod_western_isles={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 78 "normal_eyelashes" 78 }
  		beards={ "western_beards_straight" 153 "no_beard" 0 }
- 		cloaks={ "fp1_cloak" 226 "no_cloak" 0 }
- 		gene_bs_cloak={ "cloak" 255 "no_cloak" 0 }
- 		hairstyles={ "all_hairstyles" 127 "all_hairstyles" 0 }
+ 		hairstyles={ "all_hairstyles" 95 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 104 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 94 "no_clothes_hood" 0 }
  		clothes={ "northern_high_nobility_clothes" 7 "most_clothes" 0 }
  		headgear={ "northern_high_nobility" 32 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
+ 		gene_cloak={ "cloak_additive" 255 "cloak_additive" 0 }
  }
 	entity={ 979141817 979141817 }
 	tags={ {
@@ -142,6 +145,10 @@ challenge_character_gudrod_western_isles={
 		}
  {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=75156179
 			invert=no
 		}
  {

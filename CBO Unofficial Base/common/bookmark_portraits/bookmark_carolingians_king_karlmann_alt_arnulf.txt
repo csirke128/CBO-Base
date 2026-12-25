@@ -2,7 +2,8 @@
 # History database id:7945
 bookmark_carolingians_king_karlmann_alt_arnulf={
 	type=boy
-	id=1624081089
+	id=20378
+	random_seed=1624081089
 	age=0.170000
 	genes={ 		hair_color={ 144 151 214 197 }
  		skin_color={ 49 78 51 80 }
@@ -96,22 +97,22 @@ bookmark_carolingians_king_karlmann_alt_arnulf={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_7" 207 "complexion_6" 139 }
  		gene_height={ "normal_height" 131 "normal_height" 158 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 150 "body_fat_head_fat_low" 114 }
-	 		gene_bs_penis_size={ "penis_size" 95 "penis_size" 95 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 101 "penis_thickness" 101 }
-	 		gene_bs_ball_size={ "ball_size" 126 "ball_size" 126 }
-	 		gene_bs_butt_size={ "butt_size" 96 "butt_size" 96 }
-	 		gene_bs_nipples={ "nipples" 85 "nipples" 85 }
-	 		gene_bs_hips={ "hips" 57 "hips" 57 }
-	 		gene_bs_shoulders={ "shoulders" 162 "shoulders" 162 }
-	 		gene_bs_waist={ "waist" 129 "waist" 129 }
-	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 150 "body_mid" 150 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 133 "body_fat_head_fat_low" 114 }
+	 		gene_bs_penis_size={ "penis_size" 13 "penis_size" 13 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 109 "penis_thickness" 109 }
+	 		gene_bs_ball_size={ "ball_size" 43 "ball_size" 43 }
+	 		gene_bs_butt_size={ "butt_size" 68 "butt_size" 68 }
+	 		gene_bs_nipples={ "nipples" 110 "nipples" 110 }
+	 		gene_bs_hips={ "hips" 178 "hips" 178 }
+	 		gene_bs_shoulders={ "shoulders" 148 "shoulders" 148 }
+	 		gene_bs_waist={ "waist" 110 "waist" 110 }
+	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 133 "body_mid" 133 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average" 31 "body_shape_triangle_full" 18 }
+ 		gene_bs_body_shape={ "body_shape_average" 36 "body_shape_triangle_full" 18 }
  		gene_bs_bust={ "bust_clothes" 64 "bust_shape_2_full" 84 }
  		gene_age={ "old_3" 234 "old_2" 135 }
  		gene_eyebrows_shape={ "avg_spacing_high_thickness" 185 "far_spacing_low_thickness" 149 }
@@ -123,21 +124,28 @@ bookmark_carolingians_king_karlmann_alt_arnulf={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 11 "normal_eyelashes" 11 }
  		beards={ "ep2_beards" 255 "no_beard" 0 }
- 		cloaks={ "ep2_cloak_western_era1_low_nobility" 118 "no_cloak" 0 }
  		hairstyles={ "ep2_hairstyles_western" 255 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 250 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "ep2_western_era1_high_nobility_clothes" 222 "most_clothes" 0 }
- 		headgear={ "ep2_western_era1_high_nobility" 9 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 100 "no_clothes_hood" 0 }
+ 		cloaks={ "ep2_cloak_western_era1_low_nobility" 118 "no_cloak" 0 }
+ 		clothes={ "ep2_western_era1_war_nobility_clothes" 229 "most_clothes" 0 }
+ 		headgear={ "ep2_western_era1_war_nobility" 121 "no_headgear" 0 }
  		additive_headgear={ "ep2_western_era1_veils" 151 "no_additive" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
 	entity={ 3942081117 3942081117 }
 	tags={ {
 			hash=2125534279
+			invert=no
+		}
+ {
+			hash=4280794887
 			invert=no
 		}
  {
@@ -153,11 +161,11 @@ bookmark_carolingians_king_karlmann_alt_arnulf={
 			invert=no
 		}
  {
-			hash=1563190100
+			hash=3548283999
 			invert=no
 		}
  {
-			hash=1485265044
+			hash=1563190100
 			invert=no
 		}
  {

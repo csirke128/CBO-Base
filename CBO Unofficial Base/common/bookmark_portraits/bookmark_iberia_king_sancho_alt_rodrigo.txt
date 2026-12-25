@@ -2,7 +2,8 @@
 # History database id:107590
 bookmark_iberia_king_sancho_alt_rodrigo={
 	type=male
-	id=2121656939
+	id=42924
+	random_seed=2121656939
 	age=0.230000
 	genes={ 		hair_color={ 178 204 46 249 }
  		skin_color={ 173 115 176 116 }
@@ -96,17 +97,17 @@ bookmark_iberia_king_sancho_alt_rodrigo={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_2" 130 "complexion_3" 76 }
  		gene_height={ "normal_height" 132 "normal_height" 135 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 122 "body_fat_head_fat_medium" 130 }
-	 		gene_bs_penis_size={ "penis_size" 56 "penis_size" 56 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 113 "penis_thickness" 113 }
-	 		gene_bs_ball_size={ "ball_size" 174 "ball_size" 174 }
-	 		gene_bs_butt_size={ "butt_size" 85 "butt_size" 85 }
-	 		gene_bs_nipples={ "nipples" 118 "nipples" 118 }
-	 		gene_bs_hips={ "hips" 14 "hips" 14 }
-	 		gene_bs_shoulders={ "shoulders" 73 "shoulders" 73 }
-	 		gene_bs_waist={ "waist" 154 "waist" 154 }
-	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 122 "body_mid" 122 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 130 "body_fat_head_fat_medium" 130 }
+	 		gene_bs_penis_size={ "penis_size" 112 "penis_size" 112 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 70 "penis_thickness" 70 }
+	 		gene_bs_ball_size={ "ball_size" 200 "ball_size" 200 }
+	 		gene_bs_butt_size={ "butt_size" 124 "butt_size" 124 }
+	 		gene_bs_nipples={ "nipples" 74 "nipples" 74 }
+	 		gene_bs_hips={ "hips" 203 "hips" 203 }
+	 		gene_bs_shoulders={ "shoulders" 84 "shoulders" 84 }
+	 		gene_bs_waist={ "waist" 68 "waist" 68 }
+	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 130 "body_mid" 130 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
@@ -122,20 +123,23 @@ bookmark_iberia_king_sancho_alt_rodrigo={
  		eye_accessory={ "normal_eyes" 106 "normal_eyes" 106 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 207 "normal_eyelashes" 207 }
- 		beards={ "all_beards" 236 "no_beard" 0 }
- 		cloaks={ "no_cloak" 98 "no_cloak" 0 }
+ 		beards={ "all_beards" 182 "no_beard" 0 }
  		hairstyles={ "scripted_character_hairstyles_03" 125 "all_hairstyles" 0 }
  		legwear={ "fp1_common_legwear" 133 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 117 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 98 "no_cloak" 0 }
  		clothes={ "western_war_nobility_clothes" 126 "most_clothes" 0 }
  		headgear={ "ep2_western_era2_war_nobility" 236 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  		props_right={ "fp2_iberian_christian_sword" 255 "no_props" 0 }
  		props_left={ "ep2_western_jousting_shield_01" 255 "no_props" 0 }
- 		gene_additive_animations_fat={ "fat_additive" 5 "fat_additive" 0 }
+ 		gene_additive_animations_fat={ "fat_additive" 10 "fat_additive" 0 }
  		gene_additive_animations_dwarf={ "dwarf_additive" 0 "dwarf_additive" 0 }
  }
 	entity={ 1083207840 1083207840 }
@@ -144,11 +148,19 @@ bookmark_iberia_king_sancho_alt_rodrigo={
 			invert=no
 		}
  {
-			hash=726151402
+			hash=4280794887
 			invert=no
 		}
  {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=726151402
+			invert=no
+		}
+ {
+			hash=75156179
 			invert=no
 		}
  {

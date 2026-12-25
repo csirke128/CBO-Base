@@ -2,7 +2,8 @@
 # History database id:124
 bookmark_hastings_england_alt_tostig={
 	type=male
-	id=3521449188
+	id=38323
+	random_seed=3521449188
 	age=0.410000
 	genes={ 		hair_color={ 135 123 152 96 }
  		skin_color={ 38 79 38 81 }
@@ -91,27 +92,27 @@ bookmark_hastings_england_alt_tostig={
  		face_detail_nose_tip_def={ "nose_tip_def" 13 "nose_tip_def" 152 }
  		face_detail_temple_def={ "temple_def" 221 "temple_def" 134 }
  		expression_brow_wrinkles={ "brow_wrinkles_03" 23 "brow_wrinkles_03" 93 }
- 		expression_eye_wrinkles={ "eye_wrinkles_01" 195 "eye_wrinkles_01" 78 }
+ 		expression_eye_wrinkles={ "eye_wrinkles_01" 139 "eye_wrinkles_01" 78 }
  		expression_forehead_wrinkles={ "forehead_wrinkles_01" 40 "forehead_wrinkles_03" 253 }
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_1" 197 "complexion_6" 77 }
  		gene_height={ "normal_height" 120 "normal_height" 127 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 157 "body_fat_head_fat_medium" 103 }
-	 		gene_bs_penis_size={ "penis_size" 183 "penis_size" 183 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 104 "penis_thickness" 104 }
-	 		gene_bs_ball_size={ "ball_size" 4 "ball_size" 4 }
-	 		gene_bs_butt_size={ "butt_size" 40 "butt_size" 40 }
-	 		gene_bs_nipples={ "nipples" 176 "nipples" 176 }
-	 		gene_bs_hips={ "hips" 96 "hips" 96 }
-	 		gene_bs_shoulders={ "shoulders" 90 "shoulders" 90 }
-	 		gene_bs_waist={ "waist" 53 "waist" 53 }
-	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 157 "body_mid" 157 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 169 "body_fat_head_fat_medium" 103 }
+	 		gene_bs_penis_size={ "penis_size" 75 "penis_size" 75 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 101 "penis_thickness" 101 }
+	 		gene_bs_ball_size={ "ball_size" 216 "ball_size" 216 }
+	 		gene_bs_butt_size={ "butt_size" 111 "butt_size" 111 }
+	 		gene_bs_nipples={ "nipples" 74 "nipples" 74 }
+	 		gene_bs_hips={ "hips" 199 "hips" 199 }
+	 		gene_bs_shoulders={ "shoulders" 119 "shoulders" 119 }
+	 		gene_bs_waist={ "waist" 5 "waist" 5 }
+	 		gene_areolas={ "areolas_2" 0 "areolas_2" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 169 "body_mid" 169 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average" 44 "body_shape_apple_half" 0 }
+ 		gene_bs_body_shape={ "body_shape_average" 85 "body_shape_apple_half" 0 }
  		gene_bs_bust={ "bust_clothes" 105 "bust_shape_3_full" 210 }
  		gene_age={ "old_4" 58 "old_2" 197 }
  		gene_eyebrows_shape={ "far_spacing_avg_thickness" 110 "far_spacing_low_thickness" 147 }
@@ -122,30 +123,37 @@ bookmark_hastings_england_alt_tostig={
  		eye_accessory={ "normal_eyes" 180 "normal_eyes" 180 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 62 "normal_eyelashes" 62 }
- 		beards={ "all_beards" 29 "no_beard" 0 }
- 		cloaks={ "no_cloak" 98 "no_cloak" 0 }
- 		hairstyles={ "all_hairstyles" 229 "all_hairstyles" 0 }
+ 		beards={ "all_beards" 18 "no_beard" 0 }
+ 		hairstyles={ "all_hairstyles" 178 "all_hairstyles" 0 }
  		legwear={ "fp1_common_legwear" 224 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 210 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 98 "no_cloak" 0 }
  		clothes={ "western_war_nobility_clothes" 255 "most_clothes" 0 }
  		headgear={ "ep2_western_era2_war_nobility" 98 "no_headgear" 0 }
  		additive_headgear={ "ep2_western_era2_veils" 98 "no_additive" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 2697330347 2697330347 }
+	entity={ 3942081117 3942081117 }
 	tags={ {
 			hash=2125534279
 			invert=no
 		}
  {
-			hash=726151402
+			hash=4280794887
 			invert=no
 		}
  {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=726151402
 			invert=no
 		}
  {

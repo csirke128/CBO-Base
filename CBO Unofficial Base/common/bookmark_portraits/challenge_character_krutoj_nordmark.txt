@@ -2,7 +2,8 @@
 # History database id:20584
 challenge_character_krutoj_nordmark={
 	type=male
-	id=2714946615
+	id=40741
+	random_seed=2714946615
 	age=0.310000
 	genes={ 		hair_color={ 28 248 84 51 }
  		skin_color={ 70 89 82 89 }
@@ -14,7 +15,7 @@ challenge_character_krutoj_nordmark={
  		gene_eye_depth={ "eye_depth_neg" 127 "eye_depth_pos" 133 }
  		gene_eye_height={ "eye_height_pos" 139 "eye_height_pos" 134 }
  		gene_eye_distance={ "eye_distance_pos" 158 "eye_distance_neg" 122 }
- 		gene_eye_shut={ "eye_shut_pos" 138 "eye_shut_neg" 105 }
+ 		gene_eye_shut={ "eye_shut_pos" 69 "eye_shut_neg" 105 }
  		gene_forehead_angle={ "forehead_angle_neg" 111 "forehead_angle_pos" 143 }
  		gene_forehead_brow_height={ "forehead_brow_height_pos" 128 "forehead_brow_height_pos" 129 }
  		gene_forehead_roundness={ "forehead_roundness_pos" 198 "forehead_roundness_pos" 184 }
@@ -53,7 +54,7 @@ challenge_character_krutoj_nordmark={
  		gene_bs_eye_upper_lid_size={ "eye_upper_lid_size_pos" 44 "eye_upper_lid_size_pos" 77 }
  		gene_bs_forehead_brow_curve={ "forehead_brow_curve_neg" 64 "forehead_brow_curve_pos" 47 }
  		gene_bs_forehead_brow_forward={ "forehead_brow_forward_pos" 20 "forehead_brow_forward_pos" 59 }
- 		gene_bs_forehead_brow_inner_height={ "forehead_brow_inner_height_pos" 4 "forehead_brow_inner_height_pos" 46 }
+ 		gene_bs_forehead_brow_inner_height={ "forehead_brow_inner_height_pos" 127 "forehead_brow_inner_height_pos" 46 }
  		gene_bs_forehead_brow_outer_height={ "forehead_brow_outer_height_pos" 7 "forehead_brow_outer_height_pos" 105 }
  		gene_bs_forehead_brow_width={ "forehead_brow_width_pos" 24 "forehead_brow_width_pos" 23 }
  		gene_bs_jaw_def={ "jaw_def_neg" 50 "jaw_def_pos" 110 }
@@ -91,27 +92,27 @@ challenge_character_krutoj_nordmark={
  		face_detail_nose_tip_def={ "nose_tip_def" 24 "nose_tip_def" 8 }
  		face_detail_temple_def={ "temple_def" 91 "temple_def" 213 }
  		expression_brow_wrinkles={ "brow_wrinkles_02" 29 "brow_wrinkles_04" 142 }
- 		expression_eye_wrinkles={ "eye_wrinkles_01" 247 "eye_wrinkles_01" 88 }
- 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 135 "forehead_wrinkles_01" 62 }
- 		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
+ 		expression_eye_wrinkles={ "eye_wrinkles_01" 202 "eye_wrinkles_01" 88 }
+ 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 255 "forehead_wrinkles_01" 62 }
+ 		expression_other={ "cheek_wrinkles_both_01" 32 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_4" 115 "complexion_1" 193 }
  		gene_height={ "normal_height" 124 "normal_height" 164 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 130 "body_fat_head_fat_full" 151 }
-	 		gene_bs_penis_size={ "penis_size" 72 "penis_size" 72 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 130 "penis_thickness" 130 }
-	 		gene_bs_ball_size={ "ball_size" 133 "ball_size" 133 }
-	 		gene_bs_butt_size={ "butt_size" 158 "butt_size" 158 }
-	 		gene_bs_nipples={ "nipples" 145 "nipples" 145 }
-	 		gene_bs_hips={ "hips" 73 "hips" 73 }
-	 		gene_bs_shoulders={ "shoulders" 91 "shoulders" 91 }
-	 		gene_bs_waist={ "waist" 121 "waist" 121 }
-	 		gene_areolas={ "areolas_4" 0 "areolas_4" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 130 "body_mid" 130 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 120 "body_fat_head_fat_full" 151 }
+	 		gene_bs_penis_size={ "penis_size" 146 "penis_size" 146 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 133 "penis_thickness" 133 }
+	 		gene_bs_ball_size={ "ball_size" 14 "ball_size" 14 }
+	 		gene_bs_butt_size={ "butt_size" 214 "butt_size" 214 }
+	 		gene_bs_nipples={ "nipples" 128 "nipples" 128 }
+	 		gene_bs_hips={ "hips" 48 "hips" 48 }
+	 		gene_bs_shoulders={ "shoulders" 4 "shoulders" 4 }
+	 		gene_bs_waist={ "waist" 113 "waist" 113 }
+	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 120 "body_mid" 120 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_pear_half" 96 "body_shape_triangle_half" 5 }
+ 		gene_bs_body_shape={ "body_shape_pear_half" 101 "body_shape_triangle_half" 5 }
  		gene_bs_bust={ "bust_clothes" 69 "bust_shape_3_half" 64 }
  		gene_age={ "old_2" 62 "old_4" 136 }
  		gene_eyebrows_shape={ "avg_spacing_avg_thickness" 166 "far_spacing_high_thickness" 176 }
@@ -122,22 +123,29 @@ challenge_character_krutoj_nordmark={
  		eye_accessory={ "normal_eyes" 0 "normal_eyes" 0 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 131 "normal_eyelashes" 131 }
- 		beards={ "all_beards" 79 "no_beard" 0 }
- 		cloaks={ "ep2_cloak_western_era1_low_nobility" 97 "no_cloak" 0 }
- 		hairstyles={ "all_hairstyles" 123 "all_hairstyles" 0 }
- 		legwear={ "western_common_legwear" 203 "all_legwear" 0 }
+ 		beards={ "all_beards" 58 "no_beard" 0 }
+ 		hairstyles={ "all_hairstyles" 92 "all_hairstyles" 0 }
+ 		legwear={ "pol_common_legwear" 170 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "western_high_nobility_clothes" 48 "most_clothes" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 76 "no_clothes_hood" 0 }
+ 		cloaks={ "ep2_cloak_western_era1_low_nobility" 97 "no_cloak" 0 }
+ 		clothes={ "pol_high_nobility_clothes" 175 "most_clothes" 0 }
  		headgear={ "sp2_western_high_nobility" 141 "no_headgear" 0 }
  		additive_headgear={ "ep2_western_era2_veils" 203 "no_additive" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 979141817 979141817 }
+	entity={ 1903276529 1903276529 }
 	tags={ {
 			hash=2125534279
+			invert=no
+		}
+ {
+			hash=4280794887
 			invert=no
 		}
  {
@@ -146,6 +154,10 @@ challenge_character_krutoj_nordmark={
 		}
  {
 			hash=2793867254
+			invert=no
+		}
+ {
+			hash=75156179
 			invert=no
 		}
  {

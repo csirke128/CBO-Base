@@ -2,7 +2,7 @@
 # History database id:72048
 challenge_character_piarres_albarracin={
 	type=male
-	id=40045
+	id=63342
 	random_seed=2969890123
 	age=0.250000
 	genes={ 		hair_color={ 127 248 127 248 }
@@ -97,22 +97,22 @@ challenge_character_piarres_albarracin={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_3" 157 "complexion_4" 157 }
  		gene_height={ "normal_height" 140 "normal_height" 140 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 165 "body_fat_head_fat_medium" 144 }
-	 		gene_bs_penis_size={ "penis_size" 68 "penis_size" 68 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 56 "penis_thickness" 56 }
-	 		gene_bs_ball_size={ "ball_size" 36 "ball_size" 36 }
-	 		gene_bs_butt_size={ "butt_size" 37 "butt_size" 37 }
-	 		gene_bs_nipples={ "nipples" 73 "nipples" 73 }
-	 		gene_bs_hips={ "hips" 86 "hips" 86 }
-	 		gene_bs_shoulders={ "shoulders" 123 "shoulders" 123 }
-	 		gene_bs_waist={ "waist" 132 "waist" 132 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 171 "body_fat_head_fat_medium" 144 }
+	 		gene_bs_penis_size={ "penis_size" 4 "penis_size" 4 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 99 "penis_thickness" 99 }
+	 		gene_bs_ball_size={ "ball_size" 201 "ball_size" 201 }
+	 		gene_bs_butt_size={ "butt_size" 44 "butt_size" 44 }
+	 		gene_bs_nipples={ "nipples" 18 "nipples" 18 }
+	 		gene_bs_hips={ "hips" 91 "hips" 91 }
+	 		gene_bs_shoulders={ "shoulders" 128 "shoulders" 128 }
+	 		gene_bs_waist={ "waist" 83 "waist" 83 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 165 "body_mid" 165 }
+			gene_bs_body_fat_distribution={ "body_mid" 171 "body_mid" 171 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_apple_half" 164 "body_shape_apple_half" 0 }
+ 		gene_bs_body_shape={ "body_shape_apple_half" 148 "body_shape_apple_half" 0 }
  		gene_bs_bust={ "bust_clothes" 99 "bust_shape_2_full" 124 }
  		gene_age={ "old_4" 165 "old_4" 165 }
  		gene_eyebrows_shape={ "far_spacing_avg_thickness" 162 "avg_spacing_high_thickness" 162 }
@@ -120,27 +120,26 @@ challenge_character_piarres_albarracin={
  		gene_body_hair={ "body_hair_sparse" 151 "body_hair_dense" 151 }
  		gene_hair_type={ "hair_curly" 162 "hair_curly" 162 }
  		gene_baldness={ "male_pattern_baldness" 246 "male_pattern_baldness" 246 }
- 		eye_accessory={ "normal_eyes_no_shadow" 255 "normal_eyes" 233 }
+ 		eye_accessory={ "normal_eyes" 233 "normal_eyes" 233 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 21 "normal_eyelashes" 21 }
- 		beards={ "all_beards" 135 "no_beard" 0 }
- 		cloaks={ "no_cloak" 57 "no_cloak" 0 }
- 		hairstyles={ "all_hairstyles" 166 "all_hairstyles" 0 }
+ 		beards={ "all_beards" 130 "no_beard" 0 }
+ 		hairstyles={ "all_hairstyles" 154 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 70 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 7 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 57 "no_cloak" 0 }
  		clothes={ "fp4_western_era3_low_nobility_clothes" 31 "most_clothes" 0 }
- 		headgear={ "fp4_western_low_nobility" 32 "no_headgear" 0 }
+ 		headgear={ "fp2_christian_low_nobility" 158 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
 	entity={ 2616704408 2616704408 }
 	tags={ {
-			hash=1989892411
-			invert=no
-		}
- {
 			hash=2125534279
 			invert=no
 		}
@@ -165,7 +164,15 @@ challenge_character_piarres_albarracin={
 			invert=no
 		}
  {
+			hash=1219709797
+			invert=no
+		}
+ {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=1485265044
 			invert=no
 		}
  {

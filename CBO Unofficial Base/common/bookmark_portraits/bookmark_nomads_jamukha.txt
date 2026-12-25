@@ -1,10 +1,10 @@
 # Auto generated file, do not edit manually. Created using console command dump_bookmark_portraits
 # History database id:mpo_mongol_1
 bookmark_nomads_jamukha={
-	type=male
-	id=31771
+	type=boy
+	id=65309
 	random_seed=1628560185
-	age=0.180000
+	age=0.160000
 	genes={ 		hair_color={ 89 242 89 242 }
  		skin_color={ 248 129 219 127 }
  		eye_color={ 31 251 31 251 }
@@ -92,27 +92,27 @@ bookmark_nomads_jamukha={
  		face_detail_nose_tip_def={ "nose_tip_def" 45 "nose_tip_def" 20 }
  		face_detail_temple_def={ "temple_def" 0 "temple_def" 0 }
  		expression_brow_wrinkles={ "brow_wrinkles_04" 10 "brow_wrinkles_04" 10 }
- 		expression_eye_wrinkles={ "eye_wrinkles_01" 198 "eye_wrinkles_01" 27 }
+ 		expression_eye_wrinkles={ "eye_wrinkles_01" 27 "eye_wrinkles_01" 27 }
  		expression_forehead_wrinkles={ "forehead_wrinkles_02" 240 "forehead_wrinkles_02" 240 }
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_3" 231 "complexion_3" 231 }
  		gene_height={ "normal_height" 119 "normal_height" 121 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 173 "body_fat_head_fat_low" 108 }
-	 		gene_bs_penis_size={ "penis_size" 144 "penis_size" 144 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 87 "penis_thickness" 87 }
-	 		gene_bs_ball_size={ "ball_size" 145 "ball_size" 145 }
-	 		gene_bs_butt_size={ "butt_size" 43 "butt_size" 43 }
-	 		gene_bs_nipples={ "nipples" 134 "nipples" 134 }
-	 		gene_bs_hips={ "hips" 110 "hips" 110 }
-	 		gene_bs_shoulders={ "shoulders" 216 "shoulders" 216 }
-	 		gene_bs_waist={ "waist" 133 "waist" 133 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 180 "body_fat_head_fat_low" 108 }
+	 		gene_bs_penis_size={ "penis_size" 53 "penis_size" 53 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 37 "penis_thickness" 37 }
+	 		gene_bs_ball_size={ "ball_size" 13 "ball_size" 13 }
+	 		gene_bs_butt_size={ "butt_size" 140 "butt_size" 140 }
+	 		gene_bs_nipples={ "nipples" 142 "nipples" 142 }
+	 		gene_bs_hips={ "hips" 180 "hips" 180 }
+	 		gene_bs_shoulders={ "shoulders" 134 "shoulders" 134 }
+	 		gene_bs_waist={ "waist" 136 "waist" 136 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 173 "body_mid" 173 }
+			gene_bs_body_fat_distribution={ "body_mid" 180 "body_mid" 180 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_triangle_full" 142 "body_shape_triangle_full" 0 }
+ 		gene_bs_body_shape={ "body_shape_triangle_full" 152 "body_shape_triangle_full" 0 }
  		gene_bs_bust={ "bust_clothes" 32 "bust_shape_3_half" 101 }
  		gene_age={ "old_3" 140 "old_3" 140 }
  		gene_eyebrows_shape={ "avg_spacing_high_thickness" 254 "far_spacing_low_thickness" 254 }
@@ -124,33 +124,38 @@ bookmark_nomads_jamukha={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 154 "normal_eyelashes" 154 }
  		beards={ "mpo_mongol_beards" 255 "no_beard" 0 }
- 		hairstyles={ "mpo_mongol_hairstyles" 85 "all_hairstyles" 0 }
+ 		hairstyles={ "mpo_mongol_hairstyles" 84 "all_hairstyles" 0 }
  		legwear={ "mena_war_legwear" 255 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 216 "no_clothes_hood" 0 }
  		clothes={ "mpo_mongol_war_nobility_clothes" 255 "most_clothes" 0 }
  		headgear={ "mpo_mongol_war_nobility" 255 "no_headgear" 0 }
  		gene_balding_hair_effect={ "shaved_baldness" 255 "no_baldness" 0 }
- 		gene_cloak={ "cloak_additive" 255 "cloak_additive" 0 }
  }
-	override={
-		portrait_modifier_overrides={
-			custom_hair=m_hair_mpo_mongol_01
-			custom_clothes=m_clothes_sec_mpo_mongol_war_01
-			custom_headgear=m_headgear_sec_mpo_mongol_war_nob_01
-			custom_beards=m_beard_mpo_mongol_06
-		}
-	}
-
-	entity={ 979141817 979141817 }
+	entity={ 616600735 616600735 }
 	tags={ {
 			hash=2125534279
 			invert=no
 		}
  {
+			hash=4280794887
+			invert=no
+		}
+ {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=2495432340
+			invert=no
+		}
+ {
+			hash=876021575
 			invert=no
 		}
  {
@@ -167,6 +172,10 @@ bookmark_nomads_jamukha={
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=2842715111
 			invert=no
 		}
  {

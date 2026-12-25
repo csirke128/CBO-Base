@@ -1438,7 +1438,11 @@ entity = {
 	state = {	name = "divine_ecstasy_kneeling"										animation = "head_divine_ecstasy_kneeling" looping = no next_state = "divine_ecstasy_kneeling" }
 	state = {	name = "whipping"														animation = "head_whipping" looping = no next_state = "whipping" }
 	state = {	name = "self_flagellation"												animation = "head_self_flagellation" looping = no next_state = "self_flagellation" }
-	# CK3 1.21: restore missing vanilla animation states
+
+	#################################################################################################################################################################
+	#																				GDP																				#
+	#################################################################################################################################################################
+
 	state = {	name = "singing"														animation = "head_singing" looping = no next_state = "singing" }
 	state = {	name = "singing"														animation = "head_singing" looping = no next_state = "singing_loop" }
 	state = {	name = "singing_loop"													animation = "head_singing_loop" looping = no next_state = "singing_loop" }

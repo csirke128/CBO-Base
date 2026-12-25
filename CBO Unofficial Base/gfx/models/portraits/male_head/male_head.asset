@@ -661,7 +661,11 @@ skeletal_animation_set = {
 	animation = { id = "head_divine_ecstasy_kneeling"												type = "male_head_divine_ecstasy_kneeling.anim" }
 	animation = { id = "head_whipping"																type = "male_head_whipping.anim" }
 	animation = { id = "head_self_flagellation"														type = "male_head_self_flagellation.anim" }
-	# CK3 1.21: restore missing vanilla animation mappings
+
+	#########################
+	#			GDP			#
+	#########################
+
 	animation = { id = "head_singing"																type = "male_head_singing.anim" }
 	animation = { id = "head_singing_loop"															type = "male_head_singing_loop.anim" }
 	animation = { id = "head_dromedary_riding"														type = "male_head_dromedary_riding.anim" }

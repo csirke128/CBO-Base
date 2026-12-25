@@ -2,7 +2,7 @@
 # History database id:223541
 bookmark_swords_of_faith_sibylla_baudouin_son={
 	type=boy
-	id=43307
+	id=67735
 	random_seed=3031254856
 	genes={ 		hair_color={ 222 201 243 196 }
  		skin_color={ 92 64 99 91 }
@@ -97,14 +97,14 @@ bookmark_swords_of_faith_sibylla_baudouin_son={
  		complexion={ "complexion_3" 99 "complexion_4" 235 }
  		gene_height={ "normal_height" 157 "normal_height" 123 }
  		gene_bs_body_type={ "body_fat_head_fat_full" 127 "body_fat_head_fat_full" 107 }
-	 		gene_bs_penis_size={ "penis_size" 50 "penis_size" 50 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 53 "penis_thickness" 53 }
-	 		gene_bs_ball_size={ "ball_size" 216 "ball_size" 216 }
-	 		gene_bs_butt_size={ "butt_size" 86 "butt_size" 86 }
-	 		gene_bs_nipples={ "nipples" 28 "nipples" 28 }
-	 		gene_bs_hips={ "hips" 21 "hips" 21 }
-	 		gene_bs_shoulders={ "shoulders" 116 "shoulders" 116 }
-	 		gene_bs_waist={ "waist" 96 "waist" 96 }
+	 		gene_bs_penis_size={ "penis_size" 66 "penis_size" 66 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 139 "penis_thickness" 139 }
+	 		gene_bs_ball_size={ "ball_size" 75 "ball_size" 75 }
+	 		gene_bs_butt_size={ "butt_size" 171 "butt_size" 171 }
+	 		gene_bs_nipples={ "nipples" 95 "nipples" 95 }
+	 		gene_bs_hips={ "hips" 0 "hips" 0 }
+	 		gene_bs_shoulders={ "shoulders" 160 "shoulders" 160 }
+	 		gene_bs_waist={ "waist" 122 "waist" 122 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
 			gene_bs_body_fat_distribution={ "body_mid" 127 "body_mid" 127 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
@@ -123,13 +123,16 @@ bookmark_swords_of_faith_sibylla_baudouin_son={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "no_eyelashes" 127 "normal_eyelashes" 211 }
  		beards={ "no_beard" 140 "no_beard" 0 }
- 		cloaks={ "no_cloak" 140 "no_cloak" 0 }
  		hairstyles={ "all_hairstyles" 11 "all_hairstyles" 0 }
  		legwear={ "no_legwear" 137 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 137 "no_clothes_hood" 0 }
+ 		cloaks={ "gdp_western_commoner_cloak" 35 "no_cloak" 0 }
  		clothes={ "western_children_commoner_clothes" 60 "most_clothes" 0 }
  		headgear={ "no_headgear" 0 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
@@ -141,6 +144,14 @@ bookmark_swords_of_faith_sibylla_baudouin_son={
 		}
  {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=4248726513
+			invert=no
+		}
+ {
+			hash=242672957
 			invert=no
 		}
  }

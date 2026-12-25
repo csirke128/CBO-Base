@@ -2,7 +2,8 @@
 # History database id:163096
 challenge_character_muhammad_africa={
 	type=male
-	id=3334340002
+	id=17199
+	random_seed=3334340002
 	age=0.370000
 	genes={ 		hair_color={ 2 252 43 240 }
  		skin_color={ 126 151 129 155 }
@@ -14,7 +15,7 @@ challenge_character_muhammad_africa={
  		gene_eye_depth={ "eye_depth_neg" 125 "eye_depth_pos" 130 }
  		gene_eye_height={ "eye_height_neg" 117 "eye_height_neg" 95 }
  		gene_eye_distance={ "eye_distance_neg" 115 "eye_distance_pos" 140 }
- 		gene_eye_shut={ "eye_shut_pos" 242 "eye_shut_pos" 128 }
+ 		gene_eye_shut={ "eye_shut_pos" 121 "eye_shut_pos" 128 }
  		gene_forehead_angle={ "forehead_angle_neg" 109 "forehead_angle_pos" 143 }
  		gene_forehead_brow_height={ "forehead_brow_height_neg" 124 "forehead_brow_height_pos" 157 }
  		gene_forehead_roundness={ "forehead_roundness_pos" 179 "forehead_roundness_pos" 151 }
@@ -53,7 +54,7 @@ challenge_character_muhammad_africa={
  		gene_bs_eye_upper_lid_size={ "eye_upper_lid_size_pos" 131 "eye_upper_lid_size_pos" 48 }
  		gene_bs_forehead_brow_curve={ "forehead_brow_curve_neg" 76 "forehead_brow_curve_pos" 3 }
  		gene_bs_forehead_brow_forward={ "forehead_brow_forward_pos" 32 "forehead_brow_forward_neg" 10 }
- 		gene_bs_forehead_brow_inner_height={ "forehead_brow_inner_height_pos" 70 "forehead_brow_inner_height_neg" 26 }
+ 		gene_bs_forehead_brow_inner_height={ "forehead_brow_inner_height_pos" 127 "forehead_brow_inner_height_neg" 26 }
  		gene_bs_forehead_brow_outer_height={ "forehead_brow_outer_height_pos" 51 "forehead_brow_outer_height_neg" 90 }
  		gene_bs_forehead_brow_width={ "forehead_brow_width_neg" 109 "forehead_brow_width_pos" 24 }
  		gene_bs_jaw_def={ "jaw_def_neg" 40 "jaw_def_pos" 85 }
@@ -91,22 +92,22 @@ challenge_character_muhammad_africa={
  		face_detail_nose_tip_def={ "nose_tip_def" 251 "nose_tip_def" 1 }
  		face_detail_temple_def={ "temple_def" 204 "temple_def" 247 }
  		expression_brow_wrinkles={ "brow_wrinkles_01" 219 "brow_wrinkles_01" 29 }
- 		expression_eye_wrinkles={ "eye_wrinkles_02" 182 "eye_wrinkles_01" 88 }
- 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 50 "forehead_wrinkles_01" 37 }
- 		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
+ 		expression_eye_wrinkles={ "eye_wrinkles_02" 255 "eye_wrinkles_01" 88 }
+ 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 174 "forehead_wrinkles_01" 37 }
+ 		expression_other={ "cheek_wrinkles_both_01" 43 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_4" 239 "complexion_3" 236 }
  		gene_height={ "normal_height" 162 "normal_height" 126 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 141 "body_fat_head_fat_full" 126 }
-	 		gene_bs_penis_size={ "penis_size" 98 "penis_size" 98 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 205 "penis_thickness" 205 }
-	 		gene_bs_ball_size={ "ball_size" 28 "ball_size" 28 }
-	 		gene_bs_butt_size={ "butt_size" 2 "butt_size" 2 }
-	 		gene_bs_nipples={ "nipples" 148 "nipples" 148 }
-	 		gene_bs_hips={ "hips" 120 "hips" 120 }
-	 		gene_bs_shoulders={ "shoulders" 35 "shoulders" 35 }
-	 		gene_bs_waist={ "waist" 109 "waist" 109 }
-	 		gene_areolas={ "areolas_4" 0 "areolas_4" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 141 "body_mid" 141 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 132 "body_fat_head_fat_full" 126 }
+	 		gene_bs_penis_size={ "penis_size" 72 "penis_size" 72 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 66 "penis_thickness" 66 }
+	 		gene_bs_ball_size={ "ball_size" 77 "ball_size" 77 }
+	 		gene_bs_butt_size={ "butt_size" 7 "butt_size" 7 }
+	 		gene_bs_nipples={ "nipples" 168 "nipples" 168 }
+	 		gene_bs_hips={ "hips" 130 "hips" 130 }
+	 		gene_bs_shoulders={ "shoulders" 82 "shoulders" 82 }
+	 		gene_bs_waist={ "waist" 95 "waist" 95 }
+	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 132 "body_mid" 132 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
@@ -122,19 +123,22 @@ challenge_character_muhammad_africa={
  		eye_accessory={ "bloodshot_eyes" 255 "normal_eyes" 176 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 13 "normal_eyelashes" 13 }
- 		gene_drunkard={ "drunkard" 218 "drunkard" 0 }
+ 		gene_drunkard={ "drunkard" 233 "drunkard" 0 }
  		beards={ "mena_beards_curly" 175 "no_beard" 0 }
- 		hairstyles={ "all_hairstyles" 63 "all_hairstyles" 0 }
+ 		hairstyles={ "all_hairstyles" 47 "all_hairstyles" 0 }
  		legwear={ "afr_common_legwear" 53 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 167 "no_clothes_hood" 0 }
  		clothes={ "afr_high_nobility_clothes" 164 "most_clothes" 0 }
- 		headgear={ "afr_royalty" 70 "no_headgear" 0 }
+ 		headgear={ "afr_royalty" 239 "no_headgear" 0 }
  		gene_balding_hair_effect={ "baldness_stage_1" 255 "no_baldness" 0 }
  }
-	entity={ 616600735 616600735 }
+	entity={ 1903276529 1903276529 }
 	tags={ {
 			hash=2125534279
 			invert=no
@@ -145,6 +149,10 @@ challenge_character_muhammad_africa={
 		}
  {
 			hash=2793867254
+			invert=no
+		}
+ {
+			hash=75156179
 			invert=no
 		}
  {

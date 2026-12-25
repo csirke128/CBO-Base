@@ -2,7 +2,8 @@
 # History database id:110500
 bookmark_iberia_king_antso_alt_sancho={
 	type=male
-	id=2767763760
+	id=42683
+	random_seed=2767763760
 	age=0.240000
 	genes={ 		hair_color={ 172 247 113 231 }
  		skin_color={ 116 96 133 100 }
@@ -14,7 +15,7 @@ bookmark_iberia_king_antso_alt_sancho={
  		gene_eye_depth={ "eye_depth_pos" 133 "eye_depth_neg" 103 }
  		gene_eye_height={ "eye_height_neg" 124 "eye_height_pos" 127 }
  		gene_eye_distance={ "eye_distance_pos" 128 "eye_distance_pos" 136 }
- 		gene_eye_shut={ "eye_shut_pos" 70 "eye_shut_pos" 130 }
+ 		gene_eye_shut={ "eye_shut_pos" 140 "eye_shut_pos" 130 }
  		gene_forehead_angle={ "forehead_angle_pos" 148 "forehead_angle_neg" 123 }
  		gene_forehead_brow_height={ "forehead_brow_height_pos" 135 "forehead_brow_height_neg" 112 }
  		gene_forehead_roundness={ "forehead_roundness_pos" 202 "forehead_roundness_pos" 173 }
@@ -53,7 +54,7 @@ bookmark_iberia_king_antso_alt_sancho={
  		gene_bs_eye_upper_lid_size={ "eye_upper_lid_size_pos" 0 "eye_upper_lid_size_pos" 8 }
  		gene_bs_forehead_brow_curve={ "forehead_brow_curve_neg" 126 "forehead_brow_curve_neg" 68 }
  		gene_bs_forehead_brow_forward={ "forehead_brow_forward_pos" 83 "forehead_brow_forward_neg" 118 }
- 		gene_bs_forehead_brow_inner_height={ "forehead_brow_inner_height_pos" 127 "forehead_brow_inner_height_neg" 8 }
+ 		gene_bs_forehead_brow_inner_height={ "forehead_brow_inner_height_neg" 75 "forehead_brow_inner_height_neg" 8 }
  		gene_bs_forehead_brow_outer_height={ "forehead_brow_outer_height_neg" 17 "forehead_brow_outer_height_neg" 111 }
  		gene_bs_forehead_brow_width={ "forehead_brow_width_pos" 107 "forehead_brow_width_pos" 54 }
  		gene_bs_jaw_def={ "jaw_def_neg" 165 "jaw_def_neg" 106 }
@@ -91,22 +92,22 @@ bookmark_iberia_king_antso_alt_sancho={
  		face_detail_nose_tip_def={ "nose_tip_def" 61 "nose_tip_def" 68 }
  		face_detail_temple_def={ "temple_def" 211 "temple_def" 253 }
  		expression_brow_wrinkles={ "brow_wrinkles_02" 255 "brow_wrinkles_01" 128 }
- 		expression_eye_wrinkles={ "eye_wrinkles_03" 255 "eye_wrinkles_01" 19 }
- 		expression_forehead_wrinkles={ "forehead_wrinkles_02" 255 "forehead_wrinkles_01" 44 }
- 		expression_other={ "cheek_wrinkles_both_01" 31 "cheek_wrinkles_both_01" 0 }
+ 		expression_eye_wrinkles={ "eye_wrinkles_03" 250 "eye_wrinkles_01" 19 }
+ 		expression_forehead_wrinkles={ "forehead_wrinkles_02" 231 "forehead_wrinkles_01" 44 }
+ 		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_2" 134 "complexion_4" 203 }
  		gene_height={ "normal_height" 120 "normal_height" 135 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 97 "body_fat_head_fat_full" 116 }
-	 		gene_bs_penis_size={ "penis_size" 156 "penis_size" 156 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 104 "penis_thickness" 104 }
-	 		gene_bs_ball_size={ "ball_size" 69 "ball_size" 69 }
-	 		gene_bs_butt_size={ "butt_size" 92 "butt_size" 92 }
-	 		gene_bs_nipples={ "nipples" 183 "nipples" 183 }
-	 		gene_bs_hips={ "hips" 98 "hips" 98 }
-	 		gene_bs_shoulders={ "shoulders" 143 "shoulders" 143 }
-	 		gene_bs_waist={ "waist" 162 "waist" 162 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 101 "body_fat_head_fat_full" 116 }
+	 		gene_bs_penis_size={ "penis_size" 217 "penis_size" 217 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 147 "penis_thickness" 147 }
+	 		gene_bs_ball_size={ "ball_size" 143 "ball_size" 143 }
+	 		gene_bs_butt_size={ "butt_size" 204 "butt_size" 204 }
+	 		gene_bs_nipples={ "nipples" 22 "nipples" 22 }
+	 		gene_bs_hips={ "hips" 88 "hips" 88 }
+	 		gene_bs_shoulders={ "shoulders" 128 "shoulders" 128 }
+	 		gene_bs_waist={ "waist" 177 "waist" 177 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 97 "body_mid" 97 }
+			gene_bs_body_fat_distribution={ "body_mid" 101 "body_mid" 101 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
@@ -122,19 +123,22 @@ bookmark_iberia_king_antso_alt_sancho={
  		eye_accessory={ "normal_eyes" 133 "normal_eyes" 133 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 239 "normal_eyelashes" 239 }
- 		beards={ "all_beards" 164 "no_beard" 0 }
- 		cloaks={ "sp2_cloak_imperial" 152 "no_cloak" 0 }
- 		hairstyles={ "all_hairstyles" 189 "all_hairstyles" 0 }
+ 		beards={ "all_beards" 126 "no_beard" 0 }
+ 		hairstyles={ "all_hairstyles" 146 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 110 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 174 "no_clothes_hood" 0 }
+ 		cloaks={ "sp2_cloak_imperial" 152 "no_cloak" 0 }
  		clothes={ "fp2_christian_high_nobility_clothes" 116 "most_clothes" 0 }
  		headgear={ "fp2_christian_royalty" 220 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 1903276529 1903276529 }
+	entity={ 616600735 616600735 }
 	tags={ {
 			hash=2125534279
 			invert=no
@@ -145,6 +149,10 @@ bookmark_iberia_king_antso_alt_sancho={
 		}
  {
 			hash=2793867254
+			invert=no
+		}
+ {
+			hash=75156179
 			invert=no
 		}
  {

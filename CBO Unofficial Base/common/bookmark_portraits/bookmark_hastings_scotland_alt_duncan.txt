@@ -2,7 +2,7 @@
 # History database id:988
 bookmark_hastings_scotland_alt_duncan={
 	type=boy
-	id=38312
+	id=46376
 	random_seed=1891820379
 	age=0.060000
 	genes={ 		hair_color={ 177 198 154 109 }
@@ -97,17 +97,17 @@ bookmark_hastings_scotland_alt_duncan={
  		expression_other={ "cheek_wrinkles_left_01" 0 "cheek_wrinkles_left_01" 0 }
  		complexion={ "complexion_1" 114 "complexion_7" 188 }
  		gene_height={ "normal_height" 134 "normal_height" 125 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 96 "body_fat_head_fat_medium" 121 }
-	 		gene_bs_penis_size={ "penis_size" 164 "penis_size" 164 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 46 "penis_thickness" 46 }
-	 		gene_bs_ball_size={ "ball_size" 114 "ball_size" 114 }
-	 		gene_bs_butt_size={ "butt_size" 63 "butt_size" 63 }
-	 		gene_bs_nipples={ "nipples" 148 "nipples" 148 }
-	 		gene_bs_hips={ "hips" 80 "hips" 80 }
-	 		gene_bs_shoulders={ "shoulders" 166 "shoulders" 166 }
-	 		gene_bs_waist={ "waist" 73 "waist" 73 }
-	 		gene_areolas={ "areolas_3" 0 "areolas_3" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 96 "body_mid" 96 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 91 "body_fat_head_fat_medium" 121 }
+	 		gene_bs_penis_size={ "penis_size" 106 "penis_size" 106 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 222 "penis_thickness" 222 }
+	 		gene_bs_ball_size={ "ball_size" 101 "ball_size" 101 }
+	 		gene_bs_butt_size={ "butt_size" 69 "butt_size" 69 }
+	 		gene_bs_nipples={ "nipples" 89 "nipples" 89 }
+	 		gene_bs_hips={ "hips" 20 "hips" 20 }
+	 		gene_bs_shoulders={ "shoulders" 90 "shoulders" 90 }
+	 		gene_bs_waist={ "waist" 150 "waist" 150 }
+	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 91 "body_mid" 91 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
@@ -124,13 +124,16 @@ bookmark_hastings_scotland_alt_duncan={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "no_eyelashes" 127 "normal_eyelashes" 246 }
  		beards={ "no_beard" 35 "no_beard" 0 }
- 		cloaks={ "no_cloak" 35 "no_cloak" 0 }
- 		hairstyles={ "all_hairstyles" 182 "all_hairstyles" 0 }
+ 		hairstyles={ "all_hairstyles" 178 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 130 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 81 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 35 "no_cloak" 0 }
  		clothes={ "western_high_nobility_clothes" 186 "most_clothes" 0 }
  		headgear={ "no_headgear" 0 "no_headgear" 0 }
  		additive_headgear={ "ep2_western_era2_veils" 35 "no_additive" 0 }
@@ -151,6 +154,10 @@ bookmark_hastings_scotland_alt_duncan={
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=4248726513
 			invert=no
 		}
  {

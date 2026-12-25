@@ -2,7 +2,7 @@
 # History database id:218800
 challenge_character_kulin_bosna={
 	type=male
-	id=40048
+	id=63345
 	random_seed=142711761
 	age=0.250000
 	genes={ 		hair_color={ 28 239 28 239 }
@@ -97,22 +97,22 @@ challenge_character_kulin_bosna={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_1" 202 "complexion_1" 202 }
  		gene_height={ "normal_height" 116 "normal_height" 116 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 100 "body_fat_head_fat_full" 132 }
-	 		gene_bs_penis_size={ "penis_size" 117 "penis_size" 117 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 59 "penis_thickness" 59 }
-	 		gene_bs_ball_size={ "ball_size" 183 "ball_size" 183 }
-	 		gene_bs_butt_size={ "butt_size" 7 "butt_size" 7 }
-	 		gene_bs_nipples={ "nipples" 97 "nipples" 97 }
-	 		gene_bs_hips={ "hips" 33 "hips" 33 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 148 "body_fat_head_fat_full" 132 }
+	 		gene_bs_penis_size={ "penis_size" 153 "penis_size" 153 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 120 "penis_thickness" 120 }
+	 		gene_bs_ball_size={ "ball_size" 123 "ball_size" 123 }
+	 		gene_bs_butt_size={ "butt_size" 139 "butt_size" 139 }
+	 		gene_bs_nipples={ "nipples" 40 "nipples" 40 }
+	 		gene_bs_hips={ "hips" 37 "hips" 37 }
 	 		gene_bs_shoulders={ "shoulders" 138 "shoulders" 138 }
-	 		gene_bs_waist={ "waist" 120 "waist" 120 }
-	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 100 "body_mid" 100 }
+	 		gene_bs_waist={ "waist" 117 "waist" 117 }
+	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 148 "body_mid" 148 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_rectangle_full" 44 "body_shape_rectangle_full" 39 }
+ 		gene_bs_body_shape={ "body_shape_rectangle_full" 90 "body_shape_rectangle_full" 39 }
  		gene_bs_bust={ "bust_clothes" 146 "bust_shape_4_full" 183 }
  		gene_age={ "old_2" 143 "old_2" 143 }
  		gene_eyebrows_shape={ "far_spacing_avg_thickness" 2 "far_spacing_avg_thickness" 234 }
@@ -124,14 +124,16 @@ challenge_character_kulin_bosna={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 9 "normal_eyelashes" 9 }
  		beards={ "ep3_beards_curly" 190 "no_beard" 0 }
- 		cloaks={ "fp4_cloak_western" 255 "no_cloak" 0 }
- 		clothes_hoods={ "hoods" 205 "no_clothes_hood" 0 }
  		hairstyles={ "ep3_byzantine_hairstyle" 62 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 176 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 132 "no_clothes_hood" 0 }
+ 		cloaks={ "fp4_cloak_western" 255 "no_cloak" 0 }
  		clothes={ "fp4_western_era3_high_nobility_clothes" 185 "most_clothes" 0 }
  		headgear={ "western_high_nobility" 152 "no_headgear" 0 }
  		additive_headgear={ "ep2_western_era3_veils" 249 "no_additive" 0 }
@@ -151,6 +153,14 @@ challenge_character_kulin_bosna={
 			invert=no
 		}
  {
+			hash=888027698
+			invert=no
+		}
+ {
+			hash=242672957
+			invert=no
+		}
+ {
 			hash=2670398845
 			invert=no
 		}
@@ -160,6 +170,10 @@ challenge_character_kulin_bosna={
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=1288885721
 			invert=no
 		}
  {

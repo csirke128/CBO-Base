@@ -2,7 +2,8 @@
 # History database id:animation_test_female_pregnant
 bookmark_animation_test_female_pregnant={
 	type=female
-	id=1500174217
+	id=14
+	random_seed=1500174217
 	age=0.300000
 	genes={ 		hair_color={ 154 182 61 252 }
  		skin_color={ 114 105 89 68 }
@@ -96,22 +97,22 @@ bookmark_animation_test_female_pregnant={
  		expression_other={ "cheek_wrinkles_left_01" 0 "cheek_wrinkles_left_01" 0 }
  		complexion={ "complexion_1" 182 "complexion_1" 182 }
  		gene_height={ "normal_height" 120 "normal_height" 120 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 98 "body_fat_head_fat_low" 123 }
-	 		gene_bs_penis_size={ "penis_size" 103 "penis_size" 103 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 95 "penis_thickness" 95 }
-	 		gene_bs_ball_size={ "ball_size" 51 "ball_size" 51 }
-	 		gene_bs_butt_size={ "butt_size" 69 "butt_size" 69 }
-	 		gene_bs_nipples={ "nipples" 162 "nipples" 162 }
-	 		gene_bs_hips={ "hips" 170 "hips" 170 }
-	 		gene_bs_shoulders={ "shoulders" 114 "shoulders" 114 }
-	 		gene_bs_waist={ "waist" 164 "waist" 164 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 98 "body_mid" 98 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 159 "body_fat_head_fat_low" 123 }
+	 		gene_bs_penis_size={ "penis_size" 144 "penis_size" 144 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 74 "penis_thickness" 74 }
+	 		gene_bs_ball_size={ "ball_size" 8 "ball_size" 8 }
+	 		gene_bs_butt_size={ "butt_size" 100 "butt_size" 100 }
+	 		gene_bs_nipples={ "nipples" 96 "nipples" 96 }
+	 		gene_bs_hips={ "hips" 139 "hips" 139 }
+	 		gene_bs_shoulders={ "shoulders" 183 "shoulders" 183 }
+	 		gene_bs_waist={ "waist" 148 "waist" 148 }
+	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 159 "body_mid" 159 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_full" 25 "body_shape_apple_half" 0 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_full" 10 "body_shape_apple_half" 0 }
  		gene_bs_bust={ "bust_clothes" 127 "bust_shape_2_full" 159 }
  		gene_age={ "old_3" 71 "old_3" 71 }
  		gene_eyebrows_shape={ "avg_spacing_avg_thickness" 240 "close_spacing_high_thickness" 185 }
@@ -122,21 +123,28 @@ bookmark_animation_test_female_pregnant={
  		eye_accessory={ "normal_eyes" 54 "normal_eyes" 54 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 0 "normal_eyelashes" 0 }
- 		beards={ "western_beards_straight" 237 "no_beard" 0 }
- 		cloaks={ "no_cloak" 193 "no_cloak" 0 }
+ 		beards={ "fp2_beards_straight" 108 "no_beard" 0 }
  		hairstyles={ "western_hairstyles_straight" 237 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 237 "all_legwear" 0 }
  		gene_bs_pregnant={ "pregnant" 255 "pregnant" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 175 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 193 "no_cloak" 0 }
  		clothes={ "ep2_western_era1_commoner_clothes" 168 "most_clothes" 0 }
- 		headgear={ "ep2_western_era1_common" 22 "no_headgear" 0 }
+ 		headgear={ "gdp_western_era1_commoner" 27 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 3569561093 3569561093 }
+	entity={ 3631983608 3631983608 }
 	tags={ {
+			hash=1921638387
+			invert=no
+		}
+ {
 			hash=2125534279
 			invert=no
 		}
@@ -146,6 +154,10 @@ bookmark_animation_test_female_pregnant={
 		}
  {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=1485265044
 			invert=no
 		}
  }

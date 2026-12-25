@@ -2,7 +2,7 @@
 # History database id:dali_duan_12
 bookmark_china_1066_duan_silian={
 	type=male
-	id=28080
+	id=34850
 	random_seed=3285555073
 	age=0.610000
 	genes={ 		hair_color={ 7 252 91 246 }
@@ -97,22 +97,22 @@ bookmark_china_1066_duan_silian={
  		expression_other={ "cheek_wrinkles_both_01" 51 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_smooth_1" 217 "complexion_smooth_1" 217 }
  		gene_height={ "normal_height" 126 "normal_height" 126 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 181 "body_fat_head_fat_full" 138 }
-	 		gene_bs_penis_size={ "penis_size" 75 "penis_size" 75 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 66 "penis_thickness" 66 }
-	 		gene_bs_ball_size={ "ball_size" 103 "ball_size" 103 }
-	 		gene_bs_butt_size={ "butt_size" 129 "butt_size" 129 }
-	 		gene_bs_nipples={ "nipples" 132 "nipples" 132 }
-	 		gene_bs_hips={ "hips" 106 "hips" 106 }
-	 		gene_bs_shoulders={ "shoulders" 138 "shoulders" 138 }
-	 		gene_bs_waist={ "waist" 122 "waist" 122 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 181 "body_mid" 181 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 165 "body_fat_head_fat_full" 138 }
+	 		gene_bs_penis_size={ "penis_size" 135 "penis_size" 135 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 125 "penis_thickness" 125 }
+	 		gene_bs_ball_size={ "ball_size" 129 "ball_size" 129 }
+	 		gene_bs_butt_size={ "butt_size" 94 "butt_size" 94 }
+	 		gene_bs_nipples={ "nipples" 177 "nipples" 177 }
+	 		gene_bs_hips={ "hips" 122 "hips" 122 }
+	 		gene_bs_shoulders={ "shoulders" 122 "shoulders" 122 }
+	 		gene_bs_waist={ "waist" 170 "waist" 170 }
+	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 165 "body_mid" 165 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average" 46 "body_shape_average" 6 }
+ 		gene_bs_body_shape={ "body_shape_average" 41 "body_shape_average" 6 }
  		gene_bs_bust={ "bust_clothes" 138 "bust_shape_2_half" 217 }
  		gene_age={ "old_3" 154 "old_3" 154 }
  		gene_eyebrows_shape={ "far_spacing_lower_thickness" 203 "avg_spacing_low_thickness" 203 }
@@ -123,20 +123,27 @@ bookmark_china_1066_duan_silian={
  		eye_accessory={ "normal_eyes" 244 "normal_eyes" 244 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 182 "normal_eyelashes" 182 }
- 		beards={ "thin_beards_straight" 41 "no_beard" 0 }
+ 		beards={ "mpo_mongol_beards" 41 "no_beard" 0 }
  		hairstyles={ "western_hairstyles_straight" 230 "all_hairstyles" 0 }
- 		legwear={ "tgp_chinese_nobility_legwear" 255 "all_legwear" 0 }
+ 		legwear={ "tgp_chinese_nobility_legwear" 15 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
-		clothes={ "ccp9_dal_nob_01_clothes" 91 "most_clothes" 0 }
-    	headgear={ "ccp9_high_nobility_headgear" 166 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 71 "no_clothes_hood" 0 }
+ 		clothes={ "ccp9_dal_nob_01_clothes" 255 "most_clothes" 0 }
+ 		headgear={ "ccp9_high_nobility_headgear" 169 "no_headgear" 0 }
  		gene_balding_hair_effect={ "baldness_stage_1" 255 "no_baldness" 0 }
  }
 	entity={ 807438772 807438772 }
 	tags={ {
 			hash=2125534279
+			invert=no
+		}
+ {
+			hash=4280794887
 			invert=no
 		}
  {
@@ -148,15 +155,15 @@ bookmark_china_1066_duan_silian={
 			invert=no
 		}
  {
-			hash=1921638387
-			invert=no
-		}
- {
 			hash=2670398845
 			invert=no
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=2842715111
 			invert=no
 		}
  {

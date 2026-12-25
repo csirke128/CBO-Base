@@ -2,7 +2,8 @@
 # History database id:212881
 bookmark_rags_to_riches_duke_vratislav_alt_judita={
 	type=girl
-	id=2367838348
+	id=45518
+	random_seed=2367838348
 	age=0.100000
 	genes={ 		hair_color={ 145 72 179 166 }
  		skin_color={ 69 82 50 81 }
@@ -93,25 +94,25 @@ bookmark_rags_to_riches_duke_vratislav_alt_judita={
  		expression_brow_wrinkles={ "brow_wrinkles_03" 0 "brow_wrinkles_02" 220 }
  		expression_eye_wrinkles={ "eye_wrinkles_03" 166 "eye_wrinkles_02" 200 }
  		expression_forehead_wrinkles={ "forehead_wrinkles_03" 183 "forehead_wrinkles_01" 35 }
- 		expression_other={ "cheek_wrinkles_both_01" 51 "cheek_wrinkles_both_01" 0 }
+ 		expression_other={ "cheek_wrinkles_both_01" 102 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_5" 147 "complexion_5" 163 }
  		gene_height={ "normal_height" 114 "normal_height" 106 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 120 "body_fat_head_fat_low" 121 }
-	 		gene_bs_penis_size={ "penis_size" 71 "penis_size" 71 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 52 "penis_thickness" 52 }
-	 		gene_bs_ball_size={ "ball_size" 1 "ball_size" 1 }
-	 		gene_bs_butt_size={ "butt_size" 82 "butt_size" 82 }
-	 		gene_bs_nipples={ "nipples" 83 "nipples" 83 }
-	 		gene_bs_hips={ "hips" 32 "hips" 32 }
-	 		gene_bs_shoulders={ "shoulders" 125 "shoulders" 125 }
-	 		gene_bs_waist={ "waist" 243 "waist" 243 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 120 "body_mid" 120 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 132 "body_fat_head_fat_low" 121 }
+	 		gene_bs_penis_size={ "penis_size" 124 "penis_size" 124 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 56 "penis_thickness" 56 }
+	 		gene_bs_ball_size={ "ball_size" 175 "ball_size" 175 }
+	 		gene_bs_butt_size={ "butt_size" 143 "butt_size" 143 }
+	 		gene_bs_nipples={ "nipples" 48 "nipples" 48 }
+	 		gene_bs_hips={ "hips" 142 "hips" 142 }
+	 		gene_bs_shoulders={ "shoulders" 75 "shoulders" 75 }
+	 		gene_bs_waist={ "waist" 138 "waist" 138 }
+	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 132 "body_mid" 132 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_triangle_half" 15 "body_shape_hourglass_full" 0 }
+ 		gene_bs_body_shape={ "body_shape_triangle_half" 30 "body_shape_hourglass_full" 0 }
  		gene_bs_bust={ "bust_clothes" 132 "bust_shape_1_full" 136 }
  		gene_age={ "old_2" 129 "old_2" 244 }
  		gene_eyebrows_shape={ "far_spacing_lower_thickness" 179 "far_spacing_avg_thickness" 157 }
@@ -123,20 +124,39 @@ bookmark_rags_to_riches_duke_vratislav_alt_judita={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 179 "normal_eyelashes" 179 }
  		beards={ "no_beard" 125 "no_beard" 0 }
- 		cloaks={ "no_cloak" 125 "no_cloak" 0 }
  		hairstyles={ "western_hairstyles_straight" 188 "all_hairstyles" 0 }
- 		legwear={ "western_common_legwear" 188 "all_legwear" 0 }
+ 		legwear={ "pol_common_legwear" 200 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "western_low_nobility_clothes" 112 "most_clothes" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 0 "no_clothes_hood" 0 }
+ 		cloaks={ "gdp_western_commoner_era1" 176 "no_cloak" 0 }
+ 		clothes={ "pol_commoner_clothes" 0 "most_clothes" 0 }
  		headgear={ "no_headgear" 0 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 616600735 3478549277 }
+	entity={ 807438772 807438772 }
 	tags={ {
 			hash=2125534279
+			invert=no
+		}
+ {
+			hash=681013727
+			invert=no
+		}
+ {
+			hash=4248726513
+			invert=no
+		}
+ {
+			hash=242672957
+			invert=no
+		}
+ {
+			hash=3655996615
 			invert=no
 		}
  {
@@ -144,7 +164,11 @@ bookmark_rags_to_riches_duke_vratislav_alt_judita={
 			invert=no
 		}
  {
-			hash=681013727
+			hash=1563190100
+			invert=no
+		}
+ {
+			hash=1945936758
 			invert=no
 		}
  }

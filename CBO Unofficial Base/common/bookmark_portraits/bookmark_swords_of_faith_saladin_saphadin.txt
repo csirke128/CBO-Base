@@ -2,7 +2,7 @@
 # History database id:226052
 bookmark_swords_of_faith_saladin_saphadin={
 	type=male
-	id=38715
+	id=61482
 	random_seed=2419642496
 	age=0.330000
 	genes={ 		hair_color={ 101 229 23 240 }
@@ -93,26 +93,26 @@ bookmark_swords_of_faith_saladin_saphadin={
  		face_detail_temple_def={ "temple_def" 210 "temple_def" 221 }
  		expression_brow_wrinkles={ "brow_wrinkles_03" 0 "brow_wrinkles_03" 89 }
  		expression_eye_wrinkles={ "eye_wrinkles_01" 228 "eye_wrinkles_02" 129 }
- 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 187 "forehead_wrinkles_01" 48 }
+ 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 19 "forehead_wrinkles_01" 48 }
  		expression_other={ "cheek_wrinkles_both_01" 51 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_2" 188 "complexion_2" 129 }
  		gene_height={ "normal_height" 124 "normal_height" 121 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 88 "body_fat_head_fat_full" 138 }
-	 		gene_bs_penis_size={ "penis_size" 15 "penis_size" 15 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 174 "penis_thickness" 174 }
-	 		gene_bs_ball_size={ "ball_size" 33 "ball_size" 33 }
-	 		gene_bs_butt_size={ "butt_size" 77 "butt_size" 77 }
-	 		gene_bs_nipples={ "nipples" 219 "nipples" 219 }
-	 		gene_bs_hips={ "hips" 71 "hips" 71 }
-	 		gene_bs_shoulders={ "shoulders" 133 "shoulders" 133 }
-	 		gene_bs_waist={ "waist" 136 "waist" 136 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 88 "body_mid" 88 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 99 "body_fat_head_fat_full" 138 }
+	 		gene_bs_penis_size={ "penis_size" 79 "penis_size" 79 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 196 "penis_thickness" 196 }
+	 		gene_bs_ball_size={ "ball_size" 125 "ball_size" 125 }
+	 		gene_bs_butt_size={ "butt_size" 112 "butt_size" 112 }
+	 		gene_bs_nipples={ "nipples" 86 "nipples" 86 }
+	 		gene_bs_hips={ "hips" 74 "hips" 74 }
+	 		gene_bs_shoulders={ "shoulders" 121 "shoulders" 121 }
+	 		gene_bs_waist={ "waist" 147 "waist" 147 }
+	 		gene_areolas={ "areolas_2" 0 "areolas_2" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 99 "body_mid" 99 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_half" 174 "body_shape_apple_half" 49 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_half" 210 "body_shape_apple_half" 49 }
  		gene_bs_bust={ "bust_clothes" 91 "bust_shape_2_half" 63 }
  		gene_age={ "old_1" 27 "old_2" 115 }
  		gene_eyebrows_shape={ "close_spacing_avg_thickness" 252 "avg_spacing_high_thickness" 219 }
@@ -120,21 +120,24 @@ bookmark_swords_of_faith_saladin_saphadin={
  		gene_body_hair={ "body_hair_avg" 223 "body_hair_avg" 148 }
  		gene_hair_type={ "hair_wavy" 188 "hair_curly" 134 }
  		gene_baldness={ "male_pattern_baldness" 65 "male_pattern_baldness" 114 }
- 		eye_accessory={ "normal_eyes_no_shadow" 255 "normal_eyes" 133 }
+ 		eye_accessory={ "normal_eyes" 133 "normal_eyes" 133 }
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 24 "normal_eyelashes" 24 }
  		beards={ "mena_beards_curly" 175 "no_beard" 0 }
  		hairstyles={ "mena_hairstyles_wavy" 160 "all_hairstyles" 0 }
  		legwear={ "mena_nobility_legwear" 238 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 89 "no_clothes_hood" 0 }
  		clothes={ "mena_high_nobility_clothes" 126 "most_clothes" 0 }
- 		headgear={ "dde_abbasid_high_nobility" 126 "no_headgear" 0 }
+ 		headgear={ "gdp_mena_low_nobility" 101 "no_headgear" 0 }
  		gene_balding_hair_effect={ "baldness_stage_1" 255 "no_baldness" 0 }
  }
-	entity={ 2616704408 2616704408 }
+	entity={ 3267808479 3267808479 }
 	tags={ {
 			hash=2125534279
 			invert=no
@@ -145,14 +148,6 @@ bookmark_swords_of_faith_saladin_saphadin={
 		}
  {
 			hash=2793867254
-			invert=no
-		}
- {
-			hash=3672171019
-			invert=no
-		}
- {
-			hash=2495432340
 			invert=no
 		}
  {
@@ -169,6 +164,10 @@ bookmark_swords_of_faith_saladin_saphadin={
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=1485265044
 			invert=no
 		}
  }

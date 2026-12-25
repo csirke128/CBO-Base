@@ -2,7 +2,8 @@
 # History database id:70019
 challenge_character_alfonsu_asturias={
 	type=male
-	id=356601246
+	id=20112
+	random_seed=356601246
 	age=0.190000
 	genes={ 		hair_color={ 46 242 46 242 }
  		skin_color={ 55 123 55 101 }
@@ -96,22 +97,22 @@ challenge_character_alfonsu_asturias={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_1" 219 "complexion_1" 219 }
  		gene_height={ "normal_height" 126 "normal_height" 126 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 118 "body_fat_head_fat_medium" 121 }
-	 		gene_bs_penis_size={ "penis_size" 85 "penis_size" 85 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 107 "penis_thickness" 107 }
-	 		gene_bs_ball_size={ "ball_size" 94 "ball_size" 94 }
-	 		gene_bs_butt_size={ "butt_size" 54 "butt_size" 54 }
-	 		gene_bs_nipples={ "nipples" 183 "nipples" 183 }
-	 		gene_bs_hips={ "hips" 77 "hips" 77 }
-	 		gene_bs_shoulders={ "shoulders" 181 "shoulders" 181 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 113 "body_fat_head_fat_medium" 121 }
+	 		gene_bs_penis_size={ "penis_size" 94 "penis_size" 94 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 114 "penis_thickness" 114 }
+	 		gene_bs_ball_size={ "ball_size" 14 "ball_size" 14 }
+	 		gene_bs_butt_size={ "butt_size" 25 "butt_size" 25 }
+	 		gene_bs_nipples={ "nipples" 133 "nipples" 133 }
+	 		gene_bs_hips={ "hips" 36 "hips" 36 }
+	 		gene_bs_shoulders={ "shoulders" 134 "shoulders" 134 }
 	 		gene_bs_waist={ "waist" 144 "waist" 144 }
-	 		gene_areolas={ "areolas_3" 0 "areolas_3" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 118 "body_mid" 118 }
+	 		gene_areolas={ "areolas_2" 0 "areolas_2" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 113 "body_mid" 113 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_half" 117 "body_shape_apple_full" 15 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_half" 30 "body_shape_apple_full" 15 }
  		gene_bs_bust={ "bust_clothes" 85 "bust_clothes" 107 }
  		gene_age={ "old_2" 203 "old_2" 203 }
  		gene_eyebrows_shape={ "close_spacing_low_thickness" 138 "close_spacing_low_thickness" 138 }
@@ -126,13 +127,17 @@ challenge_character_alfonsu_asturias={
  		hairstyles={ "scripted_character_hairstyles_03" 168 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 232 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 130 "no_clothes_hood" 0 }
  		clothes={ "fp2_christian_high_nobility_clothes" 255 "most_clothes" 0 }
  		headgear={ "ep2_western_era1_royalty" 255 "no_headgear" 0 }
  		additive_headgear={ "ep2_western_era1_veils" 4 "no_additive" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
+ 		gene_cloak={ "cloak_additive" 255 "cloak_additive" 0 }
  }
 	entity={ 979141817 979141817 }
 	tags={ {
@@ -145,6 +150,10 @@ challenge_character_alfonsu_asturias={
 		}
  {
 			hash=2793867254
+			invert=no
+		}
+ {
+			hash=75156179
 			invert=no
 		}
  {

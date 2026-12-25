@@ -2,7 +2,8 @@
 # History database id:83357
 bookmark_rags_to_riches_petty_king_murchad_alt_brian={
 	type=male
-	id=23062137
+	id=44020
+	random_seed=23062137
 	age=0.180000
 	genes={ 		hair_color={ 195 178 246 85 }
  		skin_color={ 90 73 102 75 }
@@ -90,28 +91,28 @@ bookmark_rags_to_riches_petty_king_murchad_alt_brian={
  		face_detail_nose_ridge_def={ "nose_ridge_def_pos" 10 "nose_ridge_def_pos" 4 }
  		face_detail_nose_tip_def={ "nose_tip_def" 34 "nose_tip_def" 243 }
  		face_detail_temple_def={ "temple_def" 181 "temple_def" 139 }
- 		expression_brow_wrinkles={ "brow_wrinkles_01" 72 "brow_wrinkles_01" 204 }
+ 		expression_brow_wrinkles={ "brow_wrinkles_01" 0 "brow_wrinkles_01" 204 }
  		expression_eye_wrinkles={ "eye_wrinkles_03" 255 "eye_wrinkles_01" 58 }
  		expression_forehead_wrinkles={ "forehead_wrinkles_01" 56 "forehead_wrinkles_03" 159 }
- 		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_left_01" 0 }
+ 		expression_other={ "cheek_wrinkles_both_01" 51 "cheek_wrinkles_left_01" 0 }
  		complexion={ "complexion_6" 185 "complexion_7" 150 }
  		gene_height={ "normal_height" 139 "normal_height" 132 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 137 "body_fat_head_fat_full" 118 }
-	 		gene_bs_penis_size={ "penis_size" 211 "penis_size" 211 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 80 "penis_thickness" 80 }
-	 		gene_bs_ball_size={ "ball_size" 105 "ball_size" 105 }
-	 		gene_bs_butt_size={ "butt_size" 79 "butt_size" 79 }
-	 		gene_bs_nipples={ "nipples" 126 "nipples" 126 }
-	 		gene_bs_hips={ "hips" 36 "hips" 36 }
-	 		gene_bs_shoulders={ "shoulders" 121 "shoulders" 121 }
-	 		gene_bs_waist={ "waist" 156 "waist" 156 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 104 "body_fat_head_fat_full" 118 }
+	 		gene_bs_penis_size={ "penis_size" 83 "penis_size" 83 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 14 "penis_thickness" 14 }
+	 		gene_bs_ball_size={ "ball_size" 94 "ball_size" 94 }
+	 		gene_bs_butt_size={ "butt_size" 42 "butt_size" 42 }
+	 		gene_bs_nipples={ "nipples" 136 "nipples" 136 }
+	 		gene_bs_hips={ "hips" 205 "hips" 205 }
+	 		gene_bs_shoulders={ "shoulders" 172 "shoulders" 172 }
+	 		gene_bs_waist={ "waist" 24 "waist" 24 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 137 "body_mid" 137 }
+			gene_bs_body_fat_distribution={ "body_mid" 104 "body_mid" 104 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_half" 68 "body_shape_pear_full" 0 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_half" 37 "body_shape_pear_full" 0 }
  		gene_bs_bust={ "bust_clothes" 35 "bust_shape_2_full" 169 }
  		gene_age={ "old_1" 79 "old_1" 126 }
  		gene_eyebrows_shape={ "far_spacing_avg_thickness" 253 "far_spacing_lower_thickness" 92 }
@@ -123,24 +124,35 @@ bookmark_rags_to_riches_petty_king_murchad_alt_brian={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 237 "normal_eyelashes" 237 }
  		beards={ "no_beard" 127 "no_beard" 0 }
- 		cloaks={ "no_cloak" 194 "no_cloak" 0 }
  		hairstyles={ "northern_hairstyles_straight" 255 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 215 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "northern_war_nobility_clothes" 126 "most_clothes" 0 }
- 		headgear={ "northern_war" 126 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 165 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 194 "no_cloak" 0 }
+ 		clothes={ "northern_low_nobility_clothes" 133 "most_clothes" 0 }
+ 		headgear={ "northern_common" 209 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 979141817 979141817 }
+	entity={ 807438772 807438772 }
 	tags={ {
 			hash=2125534279
 			invert=no
 		}
  {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=75156179
+			invert=no
+		}
+ {
+			hash=3672171019
 			invert=no
 		}
  {
@@ -152,15 +164,11 @@ bookmark_rags_to_riches_petty_king_murchad_alt_brian={
 			invert=no
 		}
  {
-			hash=3548283999
-			invert=no
-		}
- {
 			hash=1563190100
 			invert=no
 		}
  {
-			hash=2842715111
+			hash=1485265044
 			invert=no
 		}
  {

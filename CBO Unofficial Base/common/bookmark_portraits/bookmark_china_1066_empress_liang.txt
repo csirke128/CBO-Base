@@ -2,7 +2,7 @@
 # History database id:tangut_liang_1
 bookmark_china_1066_empress_liang={
 	type=female
-	id=34466
+	id=42285
 	random_seed=687503161
 	age=0.258491
 	genes={ 		hair_color={ 120 242 119 242 }
@@ -15,7 +15,7 @@ bookmark_china_1066_empress_liang={
  		gene_eye_depth={ "eye_depth_pos" 132 "eye_depth_neg" 132 }
  		gene_eye_height={ "eye_height_pos" 140 "eye_height_pos" 140 }
  		gene_eye_distance={ "eye_distance_pos" 129 "eye_distance_pos" 129 }
- 		gene_eye_shut={ "eye_shut_pos" 57 "eye_shut_pos" 114 }
+ 		gene_eye_shut={ "eye_shut_pos" 114 "eye_shut_pos" 114 }
  		gene_forehead_angle={ "forehead_angle_pos" 135 "forehead_angle_pos" 135 }
  		gene_forehead_brow_height={ "forehead_brow_height_pos" 140 "forehead_brow_height_pos" 140 }
  		gene_forehead_roundness={ "forehead_roundness_pos" 147 "forehead_roundness_neg" 107 }
@@ -93,26 +93,26 @@ bookmark_china_1066_empress_liang={
  		face_detail_temple_def={ "temple_def" 34 "temple_def" 0 }
  		expression_brow_wrinkles={ "brow_wrinkles_01" 28 "brow_wrinkles_02" 133 }
  		expression_eye_wrinkles={ "eye_wrinkles_01" 255 "eye_wrinkles_01" 52 }
- 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 255 "forehead_wrinkles_01" 131 }
- 		expression_other={ "cheek_wrinkles_both_01" 84 "cheek_wrinkles_both_01" 0 }
+ 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 224 "forehead_wrinkles_01" 131 }
+ 		expression_other={ "cheek_wrinkles_both_01" 42 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_beauty_1" 255 "complexion_1" 141 }
  		gene_height={ "normal_height" 110 "normal_height" 122 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 153 "body_fat_head_fat_full" 127 }
-	 		gene_bs_penis_size={ "penis_size" 165 "penis_size" 165 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 121 "penis_thickness" 121 }
-	 		gene_bs_ball_size={ "ball_size" 82 "ball_size" 82 }
-	 		gene_bs_butt_size={ "butt_size" 106 "butt_size" 106 }
-	 		gene_bs_nipples={ "nipples" 63 "nipples" 63 }
-	 		gene_bs_hips={ "hips" 89 "hips" 89 }
-	 		gene_bs_shoulders={ "shoulders" 81 "shoulders" 81 }
-	 		gene_bs_waist={ "waist" 24 "waist" 24 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 135 "body_fat_head_fat_full" 127 }
+	 		gene_bs_penis_size={ "penis_size" 166 "penis_size" 166 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 154 "penis_thickness" 154 }
+	 		gene_bs_ball_size={ "ball_size" 17 "ball_size" 17 }
+	 		gene_bs_butt_size={ "butt_size" 44 "butt_size" 44 }
+	 		gene_bs_nipples={ "nipples" 208 "nipples" 208 }
+	 		gene_bs_hips={ "hips" 42 "hips" 42 }
+	 		gene_bs_shoulders={ "shoulders" 171 "shoulders" 171 }
+	 		gene_bs_waist={ "waist" 142 "waist" 142 }
 	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 153 "body_mid" 153 }
+			gene_bs_body_fat_distribution={ "body_mid" 135 "body_mid" 135 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_rectangle_half" 30 "body_shape_apple_full" 21 }
+ 		gene_bs_body_shape={ "body_shape_rectangle_half" 40 "body_shape_apple_full" 21 }
  		gene_bs_bust={ "bust_clothes" 121 "bust_shape_1_half" 163 }
  		gene_age={ "old_1" 156 "old_2" 211 }
  		gene_eyebrows_shape={ "far_spacing_high_thickness" 137 "avg_spacing_low_thickness" 167 }
@@ -124,17 +124,20 @@ bookmark_china_1066_empress_liang={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 195 "normal_eyelashes" 195 }
  		beards={ "tgp_chinese_beards" 77 "no_beard" 0 }
- 		hairstyles={ "tgp_chinese_hairstyles" 133 "all_hairstyles" 0 }
+ 		hairstyles={ "tgp_chinese_hairstyles" 150 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 231 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
-		clothes={ "ccp9_tan_roy_01_clothes" 13 "most_clothes" 0 }
-        headgear={ "ccp9_royalty_headgear" 203 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 64 "no_clothes_hood" 0 }
+ 		clothes={ "ccp9_tan_roy_01_clothes" 255 "most_clothes" 0 }
+ 		headgear={ "ccp9_royalty_headgear" 255 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 1903276529 1903276529 }
+	entity={ 616600735 616600735 }
 	tags={ {
 			hash=2125534279
 			invert=no
@@ -144,7 +147,7 @@ bookmark_china_1066_empress_liang={
 			invert=no
 		}
  {
-			hash=3548283999
+			hash=4280794887
 			invert=no
 		}
  {
@@ -152,7 +155,11 @@ bookmark_china_1066_empress_liang={
 			invert=no
 		}
  {
-			hash=90998856
+			hash=2842715111
+			invert=no
+		}
+ {
+			hash=2495432340
 			invert=no
 		}
  }

@@ -2,7 +2,7 @@
 # History database id:japanese_kiyohara_46
 bookmark_japan_takenori_mitsuyori={
 	type=male
-	id=27422
+	id=34096
 	random_seed=2497889254
 	age=0.660000
 	genes={ 		hair_color={ 81 249 46 244 }
@@ -94,26 +94,26 @@ bookmark_japan_takenori_mitsuyori={
  		expression_brow_wrinkles={ "brow_wrinkles_04" 6 "brow_wrinkles_04" 19 }
  		expression_eye_wrinkles={ "eye_wrinkles_02" 235 "eye_wrinkles_01" 94 }
  		expression_forehead_wrinkles={ "forehead_wrinkles_03" 170 "forehead_wrinkles_01" 19 }
- 		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
+ 		expression_other={ "cheek_wrinkles_both_01" 51 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_3" 183 "complexion_1" 133 }
  		gene_height={ "normal_height" 128 "normal_height" 127 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 119 "body_fat_head_fat_medium" 137 }
-	 		gene_bs_penis_size={ "penis_size" 31 "penis_size" 31 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 80 "penis_thickness" 80 }
-	 		gene_bs_ball_size={ "ball_size" 97 "ball_size" 97 }
-	 		gene_bs_butt_size={ "butt_size" 123 "butt_size" 123 }
-	 		gene_bs_nipples={ "nipples" 134 "nipples" 134 }
-	 		gene_bs_hips={ "hips" 14 "hips" 14 }
-	 		gene_bs_shoulders={ "shoulders" 75 "shoulders" 75 }
-	 		gene_bs_waist={ "waist" 100 "waist" 100 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 112 "body_fat_head_fat_medium" 137 }
+	 		gene_bs_penis_size={ "penis_size" 201 "penis_size" 201 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 170 "penis_thickness" 170 }
+	 		gene_bs_ball_size={ "ball_size" 163 "ball_size" 163 }
+	 		gene_bs_butt_size={ "butt_size" 61 "butt_size" 61 }
+	 		gene_bs_nipples={ "nipples" 107 "nipples" 107 }
+	 		gene_bs_hips={ "hips" 113 "hips" 113 }
+	 		gene_bs_shoulders={ "shoulders" 161 "shoulders" 161 }
+	 		gene_bs_waist={ "waist" 178 "waist" 178 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 119 "body_mid" 119 }
+			gene_bs_body_fat_distribution={ "body_mid" 112 "body_mid" 112 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_apple_full" 58 "body_shape_average" 46 }
- 		gene_bs_bust={ "bust_clothes" 91 "bust_shape_1_half" 64 }
+ 		gene_bs_body_shape={ "body_shape_apple_full" 63 "body_shape_average" 46 }
+ 		gene_bs_bust={ "bust_clothes" 72 "bust_shape_1_half" 64 }
  		gene_age={ "old_1" 99 "old_1" 47 }
  		gene_eyebrows_shape={ "far_spacing_low_thickness" 140 "far_spacing_low_thickness" 178 }
  		gene_eyebrows_fullness={ "layer_2_low_thickness" 225 "layer_2_high_thickness" 207 }
@@ -125,23 +125,22 @@ bookmark_japan_takenori_mitsuyori={
  		eyelashes_accessory={ "normal_eyelashes" 231 "normal_eyelashes" 231 }
  		beards={ "thin_beards_straight" 13 "no_beard" 0 }
  		hairstyles={ "tgp_japanese_hairstyles" 18 "all_hairstyles" 0 }
- 		legwear={ "tgp_japanese_war_legwear" 153 "all_legwear" 0 }
+ 		legwear={ "tgp_japanese_imperial_legwear" 118 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "tgp_japanese_war_nobility_clothes" 0 "most_clothes" 0 }
- 		headgear={ "tgp_japanese_war_nobility" 191 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 102 "no_clothes_hood" 0 }
+ 		clothes={ "tgp_japanese_nobility_clothes" 84 "most_clothes" 0 }
+ 		headgear={ "tgp_japanese_nobility" 233 "no_headgear" 0 }
  		gene_makeup={ "no_makeup" 147 "no_makeup" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 3150500922 3150500922 }
+	entity={ 3951422470 3951422470 }
 	tags={ {
 			hash=2125534279
-			invert=no
-		}
- {
-			hash=4280794887
 			invert=no
 		}
  {

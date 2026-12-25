@@ -2,7 +2,7 @@
 # History database id:172003
 bookmark_nomads_temujin_hoelun={
 	type=female
-	id=37696
+	id=59885
 	random_seed=1173677190
 	age=0.390000
 	genes={ 		hair_color={ 124 252 124 252 }
@@ -97,22 +97,22 @@ bookmark_nomads_temujin_hoelun={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_5" 147 "complexion_1" 164 }
  		gene_height={ "normal_height" 139 "normal_height" 114 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 139 "body_fat_head_fat_low" 116 }
-	 		gene_bs_penis_size={ "penis_size" 103 "penis_size" 103 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 39 "penis_thickness" 39 }
-	 		gene_bs_ball_size={ "ball_size" 79 "ball_size" 79 }
-	 		gene_bs_butt_size={ "butt_size" 63 "butt_size" 63 }
-	 		gene_bs_nipples={ "nipples" 123 "nipples" 123 }
-	 		gene_bs_hips={ "hips" 93 "hips" 93 }
-	 		gene_bs_shoulders={ "shoulders" 105 "shoulders" 105 }
-	 		gene_bs_waist={ "waist" 77 "waist" 77 }
-	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 139 "body_mid" 139 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 180 "body_fat_head_fat_low" 116 }
+	 		gene_bs_penis_size={ "penis_size" 6 "penis_size" 6 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 127 "penis_thickness" 127 }
+	 		gene_bs_ball_size={ "ball_size" 5 "ball_size" 5 }
+	 		gene_bs_butt_size={ "butt_size" 73 "butt_size" 73 }
+	 		gene_bs_nipples={ "nipples" 119 "nipples" 119 }
+	 		gene_bs_hips={ "hips" 69 "hips" 69 }
+	 		gene_bs_shoulders={ "shoulders" 243 "shoulders" 243 }
+	 		gene_bs_waist={ "waist" 98 "waist" 98 }
+	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 180 "body_mid" 180 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average_clothed" 209 "body_shape_average_clothed" 17 }
+ 		gene_bs_body_shape={ "body_shape_average_clothed" 199 "body_shape_average_clothed" 17 }
  		gene_bs_bust={ "bust_clothes" 75 "bust_shape_4_half" 168 }
  		gene_age={ "old_1" 153 "old_1" 153 }
  		gene_eyebrows_shape={ "far_spacing_low_thickness" 212 "avg_spacing_high_thickness" 222 }
@@ -127,25 +127,36 @@ bookmark_nomads_temujin_hoelun={
  		hairstyles={ "steppe_hairstyles_straight" 255 "all_hairstyles" 0 }
  		legwear={ "mena_war_legwear" 98 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "steppe_commoner_clothes" 255 "most_clothes" 0 }
- 		headgear={ "no_headgear" 127 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 92 "no_clothes_hood" 0 }
+ 		clothes={ "religious_steppe_high_clothes" 23 "most_clothes" 0 }
+ 		headgear={ "religious_steppe_high" 136 "no_headgear" 0 }
  		cloaks={ "no_cloak" 127 "no_cloak" 0 }
  		gene_balding_hair_effect={ "shaved_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 3942081117 3942081117 }
+	entity={ 3267808479 3267808479 }
 	tags={ {
 			hash=2125534279
 			invert=no
 		}
  {
-			hash=2670398845
+			hash=681013727
 			invert=no
 		}
  {
-			hash=681013727
+			hash=2495432340
+			invert=no
+		}
+ {
+			hash=1921638387
+			invert=no
+		}
+ {
+			hash=2670398845
 			invert=no
 		}
  {

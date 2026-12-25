@@ -2,7 +2,8 @@
 # History database id:142
 bookmark_hastings_normandy_alt_robert={
 	type=boy
-	id=1602313881
+	id=45197
+	random_seed=1602313881
 	age=0.120000
 	genes={ 		hair_color={ 119 180 189 105 }
  		skin_color={ 92 85 98 87 }
@@ -92,21 +93,21 @@ bookmark_hastings_normandy_alt_robert={
  		face_detail_temple_def={ "temple_def" 84 "temple_def" 203 }
  		expression_brow_wrinkles={ "brow_wrinkles_04" 152 "brow_wrinkles_04" 30 }
  		expression_eye_wrinkles={ "eye_wrinkles_01" 33 "eye_wrinkles_01" 9 }
- 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 246 "forehead_wrinkles_01" 21 }
+ 		expression_forehead_wrinkles={ "forehead_wrinkles_01" 255 "forehead_wrinkles_01" 21 }
  		expression_other={ "cheek_wrinkles_left_01" 0 "cheek_wrinkles_left_01" 0 }
  		complexion={ "complexion_2" 249 "complexion_7" 91 }
  		gene_height={ "normal_height" 110 "normal_height" 132 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 127 "body_fat_head_fat_full" 122 }
-	 		gene_bs_penis_size={ "penis_size" 38 "penis_size" 38 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 135 "penis_thickness" 135 }
-	 		gene_bs_ball_size={ "ball_size" 98 "ball_size" 98 }
-	 		gene_bs_butt_size={ "butt_size" 85 "butt_size" 85 }
-	 		gene_bs_nipples={ "nipples" 80 "nipples" 80 }
-	 		gene_bs_hips={ "hips" 147 "hips" 147 }
-	 		gene_bs_shoulders={ "shoulders" 126 "shoulders" 126 }
-	 		gene_bs_waist={ "waist" 118 "waist" 118 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 133 "body_fat_head_fat_full" 122 }
+	 		gene_bs_penis_size={ "penis_size" 146 "penis_size" 146 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 0 "penis_thickness" 0 }
+	 		gene_bs_ball_size={ "ball_size" 142 "ball_size" 142 }
+	 		gene_bs_butt_size={ "butt_size" 73 "butt_size" 73 }
+	 		gene_bs_nipples={ "nipples" 129 "nipples" 129 }
+	 		gene_bs_hips={ "hips" 144 "hips" 144 }
+	 		gene_bs_shoulders={ "shoulders" 131 "shoulders" 131 }
+	 		gene_bs_waist={ "waist" 148 "waist" 148 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 127 "body_mid" 127 }
+			gene_bs_body_fat_distribution={ "body_mid" 133 "body_mid" 133 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
@@ -123,24 +124,23 @@ bookmark_hastings_normandy_alt_robert={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 77 "normal_eyelashes" 77 }
  		beards={ "no_beard" 116 "no_beard" 0 }
- 		cloaks={ "no_cloak" 116 "no_cloak" 0 }
  		hairstyles={ "ep2_hairstyles_western_common" 190 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 72 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 142 "no_clothes_hood" 0 }
+ 		cloaks={ "gdp_western_commoner_era1" 226 "no_cloak" 0 }
  		clothes={ "western_low_nobility_clothes" 160 "most_clothes" 0 }
  		headgear={ "no_headgear" 0 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 616600735 3478549277 }
+	entity={ 2616704408 2616704408 }
 	tags={ {
 			hash=2125534279
-			invert=no
-		}
- {
-			hash=2670398845
 			invert=no
 		}
  {
@@ -148,7 +148,27 @@ bookmark_hastings_normandy_alt_robert={
 			invert=no
 		}
  {
+			hash=4248726513
+			invert=no
+		}
+ {
+			hash=242672957
+			invert=no
+		}
+ {
+			hash=888027698
+			invert=no
+		}
+ {
+			hash=2670398845
+			invert=no
+		}
+ {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=770905103
 			invert=no
 		}
  {

@@ -2,7 +2,8 @@
 # History database id:107511
 bookmark_iberia_king_alfonso_alt_sancha={
 	type=female
-	id=3393760526
+	id=36528
+	random_seed=3393760526
 	age=0.500000
 	genes={ 		hair_color={ 54 248 226 226 }
  		skin_color={ 145 55 152 109 }
@@ -96,22 +97,22 @@ bookmark_iberia_king_alfonso_alt_sancha={
  		expression_other={ "cheek_wrinkles_both_01" 32 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_3" 175 "complexion_2" 151 }
  		gene_height={ "normal_height" 139 "normal_height" 132 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 99 "body_fat_head_fat_medium" 135 }
-	 		gene_bs_penis_size={ "penis_size" 137 "penis_size" 137 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 109 "body_fat_head_fat_medium" 135 }
+	 		gene_bs_penis_size={ "penis_size" 71 "penis_size" 71 }
 	 		gene_bs_penis_thickness={ "penis_thickness" 130 "penis_thickness" 130 }
-	 		gene_bs_ball_size={ "ball_size" 43 "ball_size" 43 }
-	 		gene_bs_butt_size={ "butt_size" 116 "butt_size" 116 }
-	 		gene_bs_nipples={ "nipples" 77 "nipples" 77 }
-	 		gene_bs_hips={ "hips" 129 "hips" 129 }
-	 		gene_bs_shoulders={ "shoulders" 160 "shoulders" 160 }
-	 		gene_bs_waist={ "waist" 142 "waist" 142 }
+	 		gene_bs_ball_size={ "ball_size" 97 "ball_size" 97 }
+	 		gene_bs_butt_size={ "butt_size" 159 "butt_size" 159 }
+	 		gene_bs_nipples={ "nipples" 144 "nipples" 144 }
+	 		gene_bs_hips={ "hips" 89 "hips" 89 }
+	 		gene_bs_shoulders={ "shoulders" 130 "shoulders" 130 }
+	 		gene_bs_waist={ "waist" 96 "waist" 96 }
 	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 99 "body_mid" 99 }
+			gene_bs_body_fat_distribution={ "body_mid" 109 "body_mid" 109 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_rectangle_half" 25 "body_shape_rectangle_half" 23 }
+ 		gene_bs_body_shape={ "body_shape_rectangle_half" 20 "body_shape_rectangle_half" 23 }
  		gene_bs_bust={ "bust_clothes" 76 "bust_shape_1_half" 237 }
  		gene_age={ "old_1" 186 "old_4" 75 }
  		gene_eyebrows_shape={ "far_spacing_avg_thickness" 193 "avg_spacing_avg_thickness" 134 }
@@ -124,13 +125,16 @@ bookmark_iberia_king_alfonso_alt_sancha={
  		eyelashes_accessory={ "normal_eyelashes" 58 "normal_eyelashes" 58 }
  		gene_illness={ "illness" 255 "illness" 0 }
  		beards={ "fp2_beards_straight" 148 "no_beard" 0 }
- 		cloaks={ "no_cloak" 75 "no_cloak" 0 }
  		hairstyles={ "fp2_hairstyles_iberian_christian_wavy" 18 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 66 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 73 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 75 "no_cloak" 0 }
  		clothes={ "fp4_western_bedchamber_clothes" 25 "most_clothes" 0 }
  		headgear={ "no_headgear" 0 "no_headgear" 0 }
  		additive_headgear={ "ep2_western_era2_veils" 66 "no_additive" 0 }
@@ -142,7 +146,15 @@ bookmark_iberia_king_alfonso_alt_sancha={
 			invert=no
 		}
  {
+			hash=4280794887
+			invert=no
+		}
+ {
 			hash=681013727
+			invert=no
+		}
+ {
+			hash=4248726513
 			invert=no
 		}
  }

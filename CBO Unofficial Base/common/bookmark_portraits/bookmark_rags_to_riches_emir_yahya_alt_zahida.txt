@@ -2,7 +2,8 @@
 # History database id:20858
 bookmark_rags_to_riches_emir_yahya_alt_zahida={
 	type=female
-	id=3764412936
+	id=41346
+	random_seed=3764412936
 	age=0.280000
 	genes={ 		hair_color={ 117 250 49 245 }
  		skin_color={ 118 151 111 152 }
@@ -96,22 +97,22 @@ bookmark_rags_to_riches_emir_yahya_alt_zahida={
  		expression_other={ "cheek_wrinkles_both_01" 102 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_6" 218 "complexion_3" 183 }
  		gene_height={ "normal_height" 126 "normal_height" 127 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 133 "body_fat_head_fat_low" 132 }
-	 		gene_bs_penis_size={ "penis_size" 92 "penis_size" 92 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 68 "penis_thickness" 68 }
-	 		gene_bs_ball_size={ "ball_size" 127 "ball_size" 127 }
-	 		gene_bs_butt_size={ "butt_size" 79 "butt_size" 79 }
-	 		gene_bs_nipples={ "nipples" 148 "nipples" 148 }
-	 		gene_bs_hips={ "hips" 17 "hips" 17 }
-	 		gene_bs_shoulders={ "shoulders" 110 "shoulders" 110 }
-	 		gene_bs_waist={ "waist" 129 "waist" 129 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 107 "body_fat_head_fat_low" 132 }
+	 		gene_bs_penis_size={ "penis_size" 164 "penis_size" 164 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 2 "penis_thickness" 2 }
+	 		gene_bs_ball_size={ "ball_size" 72 "ball_size" 72 }
+	 		gene_bs_butt_size={ "butt_size" 54 "butt_size" 54 }
+	 		gene_bs_nipples={ "nipples" 122 "nipples" 122 }
+	 		gene_bs_hips={ "hips" 86 "hips" 86 }
+	 		gene_bs_shoulders={ "shoulders" 118 "shoulders" 118 }
+	 		gene_bs_waist={ "waist" 131 "waist" 131 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 133 "body_mid" 133 }
+			gene_bs_body_fat_distribution={ "body_mid" 107 "body_mid" 107 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_hourglass_full" 35 "body_shape_apple_full" 14 }
+ 		gene_bs_body_shape={ "body_shape_hourglass_full" 51 "body_shape_apple_full" 14 }
  		gene_bs_bust={ "bust_clothes" 116 "bust_shape_3_half" 160 }
  		gene_age={ "old_4" 92 "old_4" 133 }
  		gene_eyebrows_shape={ "avg_spacing_low_thickness" 237 "close_spacing_avg_thickness" 253 }
@@ -123,32 +124,23 @@ bookmark_rags_to_riches_emir_yahya_alt_zahida={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 97 "normal_eyelashes" 97 }
  		beards={ "mena_beards_straight" 204 "no_beard" 0 }
- 		cloaks={ "afr_cloaks" 102 "no_cloak" 0 }
- 		hairstyles={ "mena_hairstyles_straight" 170 "all_hairstyles" 0 }
+ 		hairstyles={ "sp4_mena_hairstyles" 182 "all_hairstyles" 0 }
  		legwear={ "afr_common_legwear" 204 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 112 "no_clothes_hood" 0 }
+ 		cloaks={ "afr_cloaks" 102 "no_cloak" 0 }
  		clothes={ "afr_low_nobility_clothes" 77 "most_clothes" 0 }
- 		headgear={ "afr_low_nobility" 49 "no_headgear" 0 }
+ 		headgear={ "gdp_mena_low_nobility" 54 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
 	entity={ 807438772 807438772 }
 	tags={ {
-			hash=2125534279
-			invert=no
-		}
- {
-			hash=681013727
-			invert=no
-		}
- {
-			hash=2495432340
-			invert=no
-		}
- {
-			hash=3672171019
+			hash=3954150519
 			invert=no
 		}
  {
@@ -157,6 +149,14 @@ bookmark_rags_to_riches_emir_yahya_alt_zahida={
 		}
  {
 			hash=2670398845
+			invert=no
+		}
+ {
+			hash=2125534279
+			invert=no
+		}
+ {
+			hash=681013727
 			invert=no
 		}
  {

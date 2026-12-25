@@ -2,7 +2,8 @@
 # History database id:90123
 bookmark_carolingians_charles_the_bald_alt_louis={
 	type=male
-	id=1261945565
+	id=19541
+	random_seed=1261945565
 	age=0.230000
 	genes={ 		hair_color={ 169 169 218 197 }
  		skin_color={ 79 79 79 78 }
@@ -96,17 +97,17 @@ bookmark_carolingians_charles_the_bald_alt_louis={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_left_01" 0 }
  		complexion={ "complexion_2" 101 "complexion_7" 249 }
  		gene_height={ "normal_height" 97 "normal_height" 145 }
- 		gene_bs_body_type={ "body_fat_head_fat_full" 146 "body_fat_head_fat_low" 125 }
-	 		gene_bs_penis_size={ "penis_size" 44 "penis_size" 44 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 34 "penis_thickness" 34 }
-	 		gene_bs_ball_size={ "ball_size" 76 "ball_size" 76 }
-	 		gene_bs_butt_size={ "butt_size" 10 "butt_size" 10 }
-	 		gene_bs_nipples={ "nipples" 91 "nipples" 91 }
-	 		gene_bs_hips={ "hips" 147 "hips" 147 }
-	 		gene_bs_shoulders={ "shoulders" 123 "shoulders" 123 }
-	 		gene_bs_waist={ "waist" 178 "waist" 178 }
-	 		gene_areolas={ "areolas_3" 0 "areolas_3" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 146 "body_mid" 146 }
+ 		gene_bs_body_type={ "body_fat_head_fat_full" 157 "body_fat_head_fat_low" 125 }
+	 		gene_bs_penis_size={ "penis_size" 145 "penis_size" 145 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 88 "penis_thickness" 88 }
+	 		gene_bs_ball_size={ "ball_size" 144 "ball_size" 144 }
+	 		gene_bs_butt_size={ "butt_size" 101 "butt_size" 101 }
+	 		gene_bs_nipples={ "nipples" 76 "nipples" 76 }
+	 		gene_bs_hips={ "hips" 250 "hips" 250 }
+	 		gene_bs_shoulders={ "shoulders" 163 "shoulders" 163 }
+	 		gene_bs_waist={ "waist" 156 "waist" 156 }
+	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 157 "body_mid" 157 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
@@ -123,21 +124,28 @@ bookmark_carolingians_charles_the_bald_alt_louis={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 54 "normal_eyelashes" 54 }
  		beards={ "scripted_character_beards_03" 84 "no_beard" 0 }
- 		cloaks={ "ep2_cloak_western_era1_low_nobility" 15 "no_cloak" 0 }
- 		hairstyles={ "all_hairstyles" 31 "all_hairstyles" 0 }
+ 		hairstyles={ "all_hairstyles" 23 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 78 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "ep2_western_era1_high_nobility_clothes" 136 "most_clothes" 0 }
- 		headgear={ "ep2_western_era1_high_nobility" 41 "no_headgear" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 55 "no_clothes_hood" 0 }
+ 		cloaks={ "ep2_cloak_western_era1_low_nobility" 15 "no_cloak" 0 }
+ 		clothes={ "ep2_western_era1_war_nobility_clothes" 159 "most_clothes" 0 }
+ 		headgear={ "ep2_western_era1_war_nobility" 117 "no_headgear" 0 }
  		additive_headgear={ "ep2_western_era1_veils" 100 "no_additive" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
 	entity={ 3267808479 3267808479 }
 	tags={ {
 			hash=2125534279
+			invert=no
+		}
+ {
+			hash=4280794887
 			invert=no
 		}
  {
@@ -157,11 +165,11 @@ bookmark_carolingians_charles_the_bald_alt_louis={
 			invert=no
 		}
  {
-			hash=1563190100
+			hash=3548283999
 			invert=no
 		}
  {
-			hash=1485265044
+			hash=1563190100
 			invert=no
 		}
  {

@@ -2,7 +2,8 @@
 # History database id:45105
 bookmark_persia_rostam={
 	type=male
-	id=728594837
+	id=19853
+	random_seed=728594837
 	age=0.210000
 	genes={ 		hair_color={ 38 239 38 239 }
  		skin_color={ 177 152 177 152 }
@@ -96,22 +97,22 @@ bookmark_persia_rostam={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_2" 196 "complexion_2" 196 }
  		gene_height={ "normal_height" 118 "normal_height" 118 }
- 		gene_bs_body_type={ "body_fat_head_fat_medium" 136 "body_fat_head_fat_medium" 131 }
-	 		gene_bs_penis_size={ "penis_size" 121 "penis_size" 121 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 34 "penis_thickness" 34 }
-	 		gene_bs_ball_size={ "ball_size" 161 "ball_size" 161 }
-	 		gene_bs_butt_size={ "butt_size" 149 "butt_size" 149 }
-	 		gene_bs_nipples={ "nipples" 109 "nipples" 109 }
-	 		gene_bs_hips={ "hips" 91 "hips" 91 }
-	 		gene_bs_shoulders={ "shoulders" 145 "shoulders" 145 }
-	 		gene_bs_waist={ "waist" 121 "waist" 121 }
+ 		gene_bs_body_type={ "body_fat_head_fat_medium" 156 "body_fat_head_fat_medium" 131 }
+	 		gene_bs_penis_size={ "penis_size" 200 "penis_size" 200 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 123 "penis_thickness" 123 }
+	 		gene_bs_ball_size={ "ball_size" 168 "ball_size" 168 }
+	 		gene_bs_butt_size={ "butt_size" 94 "butt_size" 94 }
+	 		gene_bs_nipples={ "nipples" 136 "nipples" 136 }
+	 		gene_bs_hips={ "hips" 50 "hips" 50 }
+	 		gene_bs_shoulders={ "shoulders" 129 "shoulders" 129 }
+	 		gene_bs_waist={ "waist" 126 "waist" 126 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 136 "body_mid" 136 }
+			gene_bs_body_fat_distribution={ "body_mid" 156 "body_mid" 156 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_triangle_half" 107 "body_shape_triangle_half" 21 }
+ 		gene_bs_body_shape={ "body_shape_triangle_half" 117 "body_shape_triangle_half" 21 }
  		gene_bs_bust={ "bust_clothes" 41 "bust_default" 66 }
  		gene_age={ "old_1" 70 "old_1" 70 }
  		gene_eyebrows_shape={ "avg_spacing_high_thickness" 252 "avg_spacing_high_thickness" 252 }
@@ -126,24 +127,27 @@ bookmark_persia_rostam={
  		hairstyles={ "scripted_character_hairstyles_01" 100 "all_hairstyles" 0 }
  		legwear={ "mena_war_legwear" 162 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 79 "no_clothes_hood" 0 }
  		clothes={ "fp3_iranian_war_nobility_clothes" 60 "most_clothes" 0 }
- 		headgear={ "fp3_iranian_war" 12 "no_headgear" 0 }
+ 		headgear={ "ep2_mena_war_nobility" 158 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 3942081117 426256745 }
+	entity={ 3942081117 3942081117 }
 	tags={ {
 			hash=2125534279
 			invert=no
 		}
  {
-			hash=681013727
+			hash=4280794887
 			invert=no
 		}
  {
-			hash=755752967
+			hash=681013727
 			invert=no
 		}
  {
@@ -155,19 +159,11 @@ bookmark_persia_rostam={
 			invert=no
 		}
  {
-			hash=3672171019
-			invert=no
-		}
- {
 			hash=1921638387
 			invert=no
 		}
  {
 			hash=2670398845
-			invert=no
-		}
- {
-			hash=3548283999
 			invert=no
 		}
  {

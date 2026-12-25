@@ -1,9 +1,9 @@
-version="1.14.1"
+version="1.15"
 tags={
 	"Portraits"
 	"Graphics"
 	"Events"
 }
 name="CBO Unofficial Base"
-supported_version="1.20.*"
+supported_version="1.21.*"
 path="mod/CBO Unofficial Base"

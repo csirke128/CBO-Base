@@ -2,7 +2,8 @@
 # History database id:animation_test_muscular_male
 bookmark_animation_test_muscular_male={
 	type=male
-	id=3907147851
+	id=16
+	random_seed=3907147851
 	age=0.300000
 	genes={ 		hair_color={ 49 234 49 234 }
  		skin_color={ 141 213 141 213 }
@@ -96,22 +97,22 @@ bookmark_animation_test_muscular_male={
  		expression_other={ "cheek_wrinkles_left_01" 0 "cheek_wrinkles_left_01" 0 }
  		complexion={ "complexion_2" 154 "complexion_2" 23 }
  		gene_height={ "normal_height" 130 "normal_height" 130 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 123 "body_fat_head_fat_low" 150 }
-	 		gene_bs_penis_size={ "penis_size" 215 "penis_size" 215 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 42 "penis_thickness" 42 }
-	 		gene_bs_ball_size={ "ball_size" 81 "ball_size" 81 }
-	 		gene_bs_butt_size={ "butt_size" 120 "butt_size" 120 }
-	 		gene_bs_nipples={ "nipples" 64 "nipples" 64 }
-	 		gene_bs_hips={ "hips" 97 "hips" 97 }
-	 		gene_bs_shoulders={ "shoulders" 157 "shoulders" 157 }
-	 		gene_bs_waist={ "waist" 139 "waist" 139 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 110 "body_fat_head_fat_low" 150 }
+	 		gene_bs_penis_size={ "penis_size" 119 "penis_size" 119 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 149 "penis_thickness" 149 }
+	 		gene_bs_ball_size={ "ball_size" 95 "ball_size" 95 }
+	 		gene_bs_butt_size={ "butt_size" 142 "butt_size" 142 }
+	 		gene_bs_nipples={ "nipples" 172 "nipples" 172 }
+	 		gene_bs_hips={ "hips" 84 "hips" 84 }
+	 		gene_bs_shoulders={ "shoulders" 175 "shoulders" 175 }
+	 		gene_bs_waist={ "waist" 46 "waist" 46 }
 	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 123 "body_mid" 123 }
+			gene_bs_body_fat_distribution={ "body_mid" 110 "body_mid" 110 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_triangle_full" 76 "body_shape_triangle_full" 0 }
+ 		gene_bs_body_shape={ "body_shape_triangle_full" 81 "body_shape_triangle_full" 0 }
  		gene_bs_bust={ "bust_clothes" 108 "bust_shape_4_half" 135 }
  		gene_age={ "old_2" 244 "old_2" 244 }
  		gene_eyebrows_shape={ "far_spacing_high_thickness" 181 "far_spacing_high_thickness" 166 }
@@ -123,23 +124,22 @@ bookmark_animation_test_muscular_male={
  		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 218 "normal_eyelashes" 218 }
  		beards={ "fp2_beards_straight" 17 "no_beard" 0 }
- 		cloaks={ "no_cloak" 89 "no_cloak" 0 }
  		hairstyles={ "fp2_hairstyles_iberian_christian_straight" 248 "all_hairstyles" 0 }
  		legwear={ "western_common_legwear" 78 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 233 "no_clothes_hood" 0 }
+ 		cloaks={ "no_cloak" 89 "no_cloak" 0 }
  		clothes={ "ep2_western_era1_commoner_clothes" 17 "most_clothes" 0 }
- 		headgear={ "ep2_western_era1_common" 254 "no_headgear" 0 }
+ 		headgear={ "gdp_western_era1_commoner" 142 "no_headgear" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
  }
 	entity={ 616600735 616600735 }
 	tags={ {
-			hash=1989892411
-			invert=no
-		}
- {
 			hash=2125534279
 			invert=no
 		}
@@ -152,11 +152,23 @@ bookmark_animation_test_muscular_male={
 			invert=no
 		}
  {
+			hash=75156179
+			invert=no
+		}
+ {
+			hash=1921638387
+			invert=no
+		}
+ {
 			hash=2670398845
 			invert=no
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=1485265044
 			invert=no
 		}
  {

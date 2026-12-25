@@ -2,7 +2,7 @@
 # History database id:naiman_guchugud_3
 bookmark_nomads_inanch_bilge_tayang={
 	type=boy
-	id=41640
+	id=65472
 	random_seed=2275245749
 	age=0.150000
 	genes={ 		hair_color={ 53 243 115 252 }
@@ -97,17 +97,17 @@ bookmark_nomads_inanch_bilge_tayang={
  		expression_other={ "cheek_wrinkles_both_01" 0 "cheek_wrinkles_both_01" 0 }
  		complexion={ "complexion_3" 247 "complexion_6" 242 }
  		gene_height={ "normal_height" 132 "normal_height" 137 }
- 		gene_bs_body_type={ "body_fat_head_fat_low" 131 "body_fat_head_fat_medium" 127 }
-	 		gene_bs_penis_size={ "penis_size" 85 "penis_size" 85 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 56 "penis_thickness" 56 }
-	 		gene_bs_ball_size={ "ball_size" 72 "ball_size" 72 }
-	 		gene_bs_butt_size={ "butt_size" 94 "butt_size" 94 }
+ 		gene_bs_body_type={ "body_fat_head_fat_low" 103 "body_fat_head_fat_medium" 127 }
+	 		gene_bs_penis_size={ "penis_size" 114 "penis_size" 114 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 135 "penis_thickness" 135 }
+	 		gene_bs_ball_size={ "ball_size" 86 "ball_size" 86 }
+	 		gene_bs_butt_size={ "butt_size" 163 "butt_size" 163 }
 	 		gene_bs_nipples={ "nipples" 110 "nipples" 110 }
-	 		gene_bs_hips={ "hips" 110 "hips" 110 }
-	 		gene_bs_shoulders={ "shoulders" 217 "shoulders" 217 }
-	 		gene_bs_waist={ "waist" 177 "waist" 177 }
-	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
-			gene_bs_body_fat_distribution={ "body_mid" 131 "body_mid" 131 }
+	 		gene_bs_hips={ "hips" 90 "hips" 90 }
+	 		gene_bs_shoulders={ "shoulders" 16 "shoulders" 16 }
+	 		gene_bs_waist={ "waist" 129 "waist" 129 }
+	 		gene_areolas={ "areolas_3" 0 "areolas_3" 0 }
+			gene_bs_body_fat_distribution={ "body_mid" 103 "body_mid" 103 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
@@ -127,14 +127,17 @@ bookmark_nomads_inanch_bilge_tayang={
  		hairstyles={ "steppe_hairstyles_straight" 36 "all_hairstyles" 0 }
  		legwear={ "mena_war_legwear" 21 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 241 "no_clothes_hood" 0 }
  		clothes={ "steppe_high_nobility_clothes" 243 "most_clothes" 0 }
- 		headgear={ "no_headgear" 0 "no_headgear" 0 }
+ 		headgear={ "steppe_high_nobility" 161 "no_headgear" 0 }
  		gene_balding_hair_effect={ "shaved_baldness" 255 "no_baldness" 0 }
  }
-	entity={ 3942081117 3942081117 }
+	entity={ 616600735 616600735 }
 	tags={ {
 			hash=2125534279
 			invert=no
@@ -148,6 +151,10 @@ bookmark_nomads_inanch_bilge_tayang={
 			invert=no
 		}
  {
+			hash=3672171019
+			invert=no
+		}
+ {
 			hash=876021575
 			invert=no
 		}
@@ -157,6 +164,10 @@ bookmark_nomads_inanch_bilge_tayang={
 		}
  {
 			hash=1563190100
+			invert=no
+		}
+ {
+			hash=1485265044
 			invert=no
 		}
  {

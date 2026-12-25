@@ -2,7 +2,7 @@
 # History database id:japanese_minamoto_murakami_12
 bookmark_japan_morofusa_toshifusa={
 	type=male
-	id=33059
+	id=40687
 	random_seed=178446813
 	age=0.310000
 	genes={ 		hair_color={ 114 251 94 250 }
@@ -98,54 +98,49 @@ bookmark_japan_morofusa_toshifusa={
  		complexion={ "complexion_1" 233 "complexion_smooth_1" 205 }
  		gene_height={ "normal_height" 108 "normal_height" 114 }
  		gene_bs_body_type={ "body_fat_head_fat_full" 119 "body_fat_head_fat_full" 147 }
-	 		gene_bs_penis_size={ "penis_size" 22 "penis_size" 22 }
-	 		gene_bs_penis_thickness={ "penis_thickness" 124 "penis_thickness" 124 }
-	 		gene_bs_ball_size={ "ball_size" 62 "ball_size" 62 }
-	 		gene_bs_butt_size={ "butt_size" 7 "butt_size" 7 }
-	 		gene_bs_nipples={ "nipples" 112 "nipples" 112 }
-	 		gene_bs_hips={ "hips" 166 "hips" 166 }
-	 		gene_bs_shoulders={ "shoulders" 139 "shoulders" 139 }
-	 		gene_bs_waist={ "waist" 33 "waist" 33 }
-	 		gene_areolas={ "areolas_1" 0 "areolas_1" 0 }
+	 		gene_bs_penis_size={ "penis_size" 19 "penis_size" 19 }
+	 		gene_bs_penis_thickness={ "penis_thickness" 105 "penis_thickness" 105 }
+	 		gene_bs_ball_size={ "ball_size" 5 "ball_size" 5 }
+	 		gene_bs_butt_size={ "butt_size" 147 "butt_size" 147 }
+	 		gene_bs_nipples={ "nipples" 75 "nipples" 75 }
+	 		gene_bs_hips={ "hips" 52 "hips" 52 }
+	 		gene_bs_shoulders={ "shoulders" 171 "shoulders" 171 }
+	 		gene_bs_waist={ "waist" 122 "waist" 122 }
+	 		gene_areolas={ "areolas_0" 0 "areolas_0" 0 }
 			gene_bs_body_fat_distribution={ "body_mid" 119 "body_mid" 119 }
 			gene_bs_upper_body_muscle={ "upper_body_muscle" 0 "upper_body_muscle" 0 }
 			gene_bs_lower_body_muscle={ "lower_body_muscle" 0 "lower_body_muscle" 0 }
 			gene_muscle_definition={ "body_muscle_definition" 0 "body_muscle_definition" 0 }
 			gene_bs_shrink_bookmark={ "shrink_bookmark" 255 "shrink_bookmark" 255 }
- 		gene_bs_body_shape={ "body_shape_average" 105 "body_shape_average" 7 }
- 		gene_bs_bust={ "bust_clothes" 148 "bust_shape_3_half" 139 }
+ 		gene_bs_body_shape={ "body_shape_average" 161 "body_shape_average" 7 }
+ 		gene_bs_bust={ "bust_clothes" 118 "bust_shape_3_half" 139 }
  		gene_age={ "old_1" 66 "old_4" 91 }
- 		gene_eyebrows_shape={ "far_spacing_low_thickness" 157 "far_spacing_low_thickness" 180 }
- 		gene_eyebrows_fullness={ "layer_2_high_thickness" 239 "layer_2_low_thickness" 206 }
+ 		gene_eyebrows_shape={ "no_eyebrows" 157 "far_spacing_low_thickness" 180 }
+ 		gene_eyebrows_fullness={ "no_eyebrows" 239 "layer_2_low_thickness" 206 }
  		gene_body_hair={ "body_hair_sparse_lower_stubble" 126 "body_hair_sparse_lower_stubble" 105 }
  		gene_hair_type={ "hair_straight_thin_beard" 92 "hair_straight_thin_beard" 145 }
  		gene_baldness={ "male_pattern_baldness" 156 "male_pattern_baldness" 185 }
  		eye_accessory={ "normal_eyes" 176 "normal_eyes" 176 }
- 		teeth_accessory={ "normal_teeth" 0 "normal_teeth" 0 }
+ 		teeth_accessory={ "ohaguro_teeth" 255 "normal_teeth" 0 }
  		eyelashes_accessory={ "normal_eyelashes" 26 "normal_eyelashes" 26 }
- 		beards={ "tgp_japanese_beards" 194 "no_beard" 0 }
- 		hairstyles={ "tgp_japanese_high_nobility_hairstyles" 46 "all_hairstyles" 0 }
- 		legwear={ "tgp_japanese_war_legwear" 38 "all_legwear" 0 }
+ 		beards={ "no_beard" 95 "no_beard" 0 }
+ 		hairstyles={ "tgp_japanese_hairstyles" 255 "all_hairstyles" 0 }
+ 		legwear={ "tgp_japanese_imperial_legwear" 38 "all_legwear" 0 }
  		gene_shrink_body={ "shrink_all" 255 "" 0 }
- 		gene_bs_additive_headgears={ "additive_headgears" 255 "" 0 }
+ 		gene_ear_stretch={ "ear_stretch" 255 "ear_stretch" 0 }
+ 		gene_bs_additive_headgears={ "additive_headgears" 255 "additive_headgears" 0 }
  		gene_bs_cloak_offset={ "cloak_offset" 255 "" 0 }
  		gene_bs_long_beard={ "long_beard" 255 "" 0 }
- 		clothes={ "tgp_japanese_war_nobility_clothes" 234 "most_clothes" 0 }
- 		headgear={ "tgp_japanese_war_high_nobility" 50 "no_headgear" 0 }
- 		gene_makeup={ "no_makeup" 130 "no_makeup" 0 }
+ 		gene_enclosed_helmet={ "enclosed_helmet" 255 "enclosed_helmet" 0 }
+ 		clothes_hoods={ "hoods" 216 "no_clothes_hood" 0 }
+ 		clothes={ "tgp_japanese_high_nobility_clothes" 63 "most_clothes" 0 }
+ 		headgear={ "tgp_japanese_high_nobility" 182 "no_headgear" 0 }
+ 		gene_makeup={ "japanese_01" 156 "no_makeup" 0 }
  		gene_balding_hair_effect={ "no_baldness" 255 "no_baldness" 0 }
- 		props_right={ "tgp_japanese_sword_01_a" 255 "no_props" 0 }
- 		gene_additive_animations_fat={ "fat_additive" 7 "fat_additive" 0 }
- 		gene_additive_animations_dwarf={ "dwarf_additive" 0 "dwarf_additive" 0 }
- 		gene_retargeting_fix={ "female_prop" 0 "female_prop" 0 }
  }
-	entity={ 912297863 912297863 }
+	entity={ 616600735 616600735 }
 	tags={ {
 			hash=2125534279
-			invert=no
-		}
- {
-			hash=4280794887
 			invert=no
 		}
  {
@@ -165,11 +160,11 @@ bookmark_japan_morofusa_toshifusa={
 			invert=no
 		}
  {
-			hash=1563190100
+			hash=1500963499
 			invert=no
 		}
  {
-			hash=1485265044
+			hash=1563190100
 			invert=no
 		}
  {
